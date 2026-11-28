@@ -95,8 +95,9 @@ Longer public drafts that expand one thread at a time:
 - [Kind, Not Agreeable](posts/24-ai-ethics-kind-not-agreeable.md) — AI ethics: why a good AI support tool should be warm and honest, not just tell people what they want to hear
 - [Little and Often](posts/25-boat-living-little-and-often.md) — Boat living: why steady, boring upkeep on an old timber boat beats waiting for a crisis, and what that means for support
 - [Only Promise What You Can Do](posts/26-support-work-philosophy-only-promise-what-you-can-do.md) — Support work philosophy: why honest, small promises that you keep build more trust than big ones that fall through
+- [Crisis Keeps Its Own Hours](posts/27-system-critique-crisis-keeps-its-own-hours.md) — System critique: why help that only opens nine to five misses the moments people need it most, and what the after-hours gap really costs
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
