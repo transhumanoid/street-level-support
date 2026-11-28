@@ -93,8 +93,9 @@ Longer public drafts that expand one thread at a time:
 - [The Pilot That Never Grows Up](posts/22-system-critique-the-pilot-that-never-grows-up.md) — System critique: why programs that work are often run as short trials and then dropped, and what steady funding changes
 - [A Bed Is Not a Home](posts/23-housing-economics-a-bed-is-not-a-home.md) — Housing economics: why nights in emergency beds and motels cost a lot and fix little, and what a real home with a lease changes
 - [Kind, Not Agreeable](posts/24-ai-ethics-kind-not-agreeable.md) — AI ethics: why a good AI support tool should be warm and honest, not just tell people what they want to hear
+- [Little and Often](posts/25-boat-living-little-and-often.md) — Boat living: why steady, boring upkeep on an old timber boat beats waiting for a crisis, and what that means for support
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
