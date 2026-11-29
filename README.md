@@ -100,8 +100,9 @@ Longer public drafts that expand one thread at a time:
 - [Not a Cheaper Substitute](posts/29-ai-ethics-not-a-cheaper-substitute.md) — AI ethics: why support tools should add to human help rather than replace it, and why swapping people for software to save money is another false economy
 - [Ask the Old Hands](posts/30-boat-living-ask-the-old-hands.md) — Boat living: why the best knowledge about an old boat often sits with the people who have done the work, and what that says about valuing lived experience in support
 - [Meet People Where They Are](posts/31-support-work-philosophy-meet-people-where-they-are.md) — Support work philosophy: why help works better when it goes to people, on their terms, instead of waiting for them to arrive at the right door on the right day
+- [Discharged to Nowhere](posts/32-system-critique-discharged-to-nowhere.md) — System critique: why sending people out of hospital or care with nowhere safe to go undoes the work just done, and how a planned handover is the cheaper path
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
