@@ -98,8 +98,9 @@ Longer public drafts that expand one thread at a time:
 - [Crisis Keeps Its Own Hours](posts/27-system-critique-crisis-keeps-its-own-hours.md) — System critique: why help that only opens nine to five misses the moments people need it most, and what the after-hours gap really costs
 - [Somewhere You'd Actually Stay](posts/28-housing-economics-somewhere-youd-actually-stay.md) — Housing economics: why the home someone chooses tends to be the home they keep, and why placing people in whatever is free next is a false saving
 - [Not a Cheaper Substitute](posts/29-ai-ethics-not-a-cheaper-substitute.md) — AI ethics: why support tools should add to human help rather than replace it, and why swapping people for software to save money is another false economy
+- [Ask the Old Hands](posts/30-boat-living-ask-the-old-hands.md) — Boat living: why the best knowledge about an old boat often sits with the people who have done the work, and what that says about valuing lived experience in support
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
