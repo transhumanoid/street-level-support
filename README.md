@@ -96,8 +96,9 @@ Longer public drafts that expand one thread at a time:
 - [Little and Often](posts/25-boat-living-little-and-often.md) — Boat living: why steady, boring upkeep on an old timber boat beats waiting for a crisis, and what that means for support
 - [Only Promise What You Can Do](posts/26-support-work-philosophy-only-promise-what-you-can-do.md) — Support work philosophy: why honest, small promises that you keep build more trust than big ones that fall through
 - [Crisis Keeps Its Own Hours](posts/27-system-critique-crisis-keeps-its-own-hours.md) — System critique: why help that only opens nine to five misses the moments people need it most, and what the after-hours gap really costs
+- [Somewhere You'd Actually Stay](posts/28-housing-economics-somewhere-youd-actually-stay.md) — Housing economics: why the home someone chooses tends to be the home they keep, and why placing people in whatever is free next is a false saving
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
