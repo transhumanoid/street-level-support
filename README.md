@@ -99,8 +99,9 @@ Longer public drafts that expand one thread at a time:
 - [Somewhere You'd Actually Stay](posts/28-housing-economics-somewhere-youd-actually-stay.md) — Housing economics: why the home someone chooses tends to be the home they keep, and why placing people in whatever is free next is a false saving
 - [Not a Cheaper Substitute](posts/29-ai-ethics-not-a-cheaper-substitute.md) — AI ethics: why support tools should add to human help rather than replace it, and why swapping people for software to save money is another false economy
 - [Ask the Old Hands](posts/30-boat-living-ask-the-old-hands.md) — Boat living: why the best knowledge about an old boat often sits with the people who have done the work, and what that says about valuing lived experience in support
+- [Meet People Where They Are](posts/31-support-work-philosophy-meet-people-where-they-are.md) — Support work philosophy: why help works better when it goes to people, on their terms, instead of waiting for them to arrive at the right door on the right day
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
