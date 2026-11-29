@@ -102,8 +102,9 @@ Longer public drafts that expand one thread at a time:
 - [Meet People Where They Are](posts/31-support-work-philosophy-meet-people-where-they-are.md) — Support work philosophy: why help works better when it goes to people, on their terms, instead of waiting for them to arrive at the right door on the right day
 - [Discharged to Nowhere](posts/32-system-critique-discharged-to-nowhere.md) — System critique: why sending people out of hospital or care with nowhere safe to go undoes the work just done, and how a planned handover is the cheaper path
 - [An Empty Flat Is Not a Fresh Start](posts/33-housing-economics-an-empty-flat-is-not-a-fresh-start.md) — Housing economics: why the small costs of moving in (a bed, a fridge, the power on) decide whether a new home lasts, and why skipping them is a false saving
+- [Success Is Being Needed Less](posts/34-ai-ethics-success-is-being-needed-less.md) — AI ethics: why a support tool should be measured by how well it helps people stand on their own, not by how long it keeps them talking
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
