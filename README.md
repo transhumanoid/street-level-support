@@ -107,8 +107,9 @@ Longer public drafts that expand one thread at a time:
 - [Listen Before You Fix](posts/36-support-work-philosophy-listen-before-you-fix.md) — Support work philosophy: why the urge to solve someone's problem straight away often gets in the way, and how listening first leads to help that actually fits
 - [Too Complex for Everyone](posts/37-system-critique-too-complex-for-everyone.md) — System critique: why people who need help with both their mental health and their drug or alcohol use often get turned away by both services, and what joined-up help looks like
 - [Catch It Before the Notice](posts/38-housing-economics-catch-it-before-the-notice.md) — Housing economics: why a small rent debt caught early is far cheaper to fix than an eviction, and what landlords, workers and neighbours can do in the first missed weeks
+- [Say It's a Machine](posts/39-ai-ethics-say-its-a-machine.md) — AI ethics: why a support tool should be plain that it's software, what it can't do, and who sees what people tell it
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
