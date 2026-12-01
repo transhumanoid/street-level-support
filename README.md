@@ -109,8 +109,9 @@ Longer public drafts that expand one thread at a time:
 - [Catch It Before the Notice](posts/38-housing-economics-catch-it-before-the-notice.md) — Housing economics: why a small rent debt caught early is far cheaper to fix than an eviction, and what landlords, workers and neighbours can do in the first missed weeks
 - [Say It's a Machine](posts/39-ai-ethics-say-its-a-machine.md) — AI ethics: why a support tool should be plain that it's software, what it can't do, and who sees what people tell it
 - [Rot Starts Where Water Sits](posts/40-boat-living-rot-starts-where-water-sits.md) — boat living: why old timber boats rot in quiet corners where water sits, and what that teaches about catching small problems early
+- [Leave the Door Open](posts/41-support-work-philosophy-leave-the-door-open.md) — support work philosophy: why people who drift away from help should be welcomed back without penalty, and what that looks like in practice
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
