@@ -119,8 +119,9 @@ Longer public drafts that expand one thread at a time:
 - [Housing First Is Not Housing Only](posts/48-housing-economics-not-housing-only.md) — housing economics: why the keys work because support comes with them, and why cutting the support is a false saving
 - [Someone Has to Answer for It](posts/49-ai-ethics-someone-has-to-answer-for-it.md) — AI ethics: why every support tool needs a named human who takes complaints, fixes mistakes and can switch it off
 - [Carry Less](posts/50-boat-living-carry-less.md) — boat living: what a small old hull teaches about owning less, and why the few things people keep deserve respect
+- [Endings Matter Too](posts/51-support-work-philosophy-endings-matter.md) — support work philosophy: why the way support finishes matters, and how to end it without leaving people stranded
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
