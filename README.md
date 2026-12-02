@@ -120,8 +120,9 @@ Longer public drafts that expand one thread at a time:
 - [Someone Has to Answer for It](posts/49-ai-ethics-someone-has-to-answer-for-it.md) — AI ethics: why every support tool needs a named human who takes complaints, fixes mistakes and can switch it off
 - [Carry Less](posts/50-boat-living-carry-less.md) — boat living: what a small old hull teaches about owning less, and why the few things people keep deserve respect
 - [Endings Matter Too](posts/51-support-work-philosophy-endings-matter.md) — support work philosophy: why the way support finishes matters, and how to end it without leaving people stranded
+- [Every Door Is the Wrong Door](posts/52-system-critique-every-door-is-the-wrong-door.md) — system critique: how services that each say "not us, go there first" leave people with more than one need with nowhere to go
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
