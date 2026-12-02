@@ -116,8 +116,9 @@ Longer public drafts that expand one thread at a time:
 - [Hull Speed](posts/45-boat-living-hull-speed.md) — boat living: why an old displacement hull has a natural pace, why pushing past it wastes effort, and what that says about recovery and support
 - [Small Courtesies](posts/46-support-work-philosophy-small-courtesies.md) — support work philosophy: why knocking, using someone's name and giving them a real choice do more for trust than any program feature
 - [Missed Appointments Are Information](posts/47-system-critique-missed-appointments-are-information.md) — system critique: why closing someone's file after a few missed appointments pushes away the people who most need help
+- [Housing First Is Not Housing Only](posts/48-housing-economics-not-housing-only.md) — housing economics: why the keys work because support comes with them, and why cutting the support is a false saving
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
