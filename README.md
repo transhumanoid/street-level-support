@@ -121,8 +121,9 @@ Longer public drafts that expand one thread at a time:
 - [Carry Less](posts/50-boat-living-carry-less.md) — boat living: what a small old hull teaches about owning less, and why the few things people keep deserve respect
 - [Endings Matter Too](posts/51-support-work-philosophy-endings-matter.md) — support work philosophy: why the way support finishes matters, and how to end it without leaving people stranded
 - [Every Door Is the Wrong Door](posts/52-system-critique-every-door-is-the-wrong-door.md) — system critique: how services that each say "not us, go there first" leave people with more than one need with nowhere to go
+- [Keep the Home During a Hospital Stay](posts/53-housing-economics-keep-the-home-during-a-hospital-stay.md) — housing economics: why people lose their homes while they're in hospital or rehab, and the cheap fixes that stop it
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
