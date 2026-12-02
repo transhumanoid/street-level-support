@@ -110,8 +110,9 @@ Longer public drafts that expand one thread at a time:
 - [Say It's a Machine](posts/39-ai-ethics-say-its-a-machine.md) — AI ethics: why a support tool should be plain that it's software, what it can't do, and who sees what people tell it
 - [Rot Starts Where Water Sits](posts/40-boat-living-rot-starts-where-water-sits.md) — boat living: why old timber boats rot in quiet corners where water sits, and what that teaches about catching small problems early
 - [Leave the Door Open](posts/41-support-work-philosophy-leave-the-door-open.md) — support work philosophy: why people who drift away from help should be welcomed back without penalty, and what that looks like in practice
+- [The Worker Keeps Changing](posts/42-system-critique-the-worker-keeps-changing.md) — system critique: why constant staff turnover undermines support, and what funders and services can do about it
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
