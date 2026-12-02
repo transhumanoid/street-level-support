@@ -117,8 +117,9 @@ Longer public drafts that expand one thread at a time:
 - [Small Courtesies](posts/46-support-work-philosophy-small-courtesies.md) — support work philosophy: why knocking, using someone's name and giving them a real choice do more for trust than any program feature
 - [Missed Appointments Are Information](posts/47-system-critique-missed-appointments-are-information.md) — system critique: why closing someone's file after a few missed appointments pushes away the people who most need help
 - [Housing First Is Not Housing Only](posts/48-housing-economics-not-housing-only.md) — housing economics: why the keys work because support comes with them, and why cutting the support is a false saving
+- [Someone Has to Answer for It](posts/49-ai-ethics-someone-has-to-answer-for-it.md) — AI ethics: why every support tool needs a named human who takes complaints, fixes mistakes and can switch it off
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
