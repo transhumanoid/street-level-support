@@ -113,8 +113,9 @@ Longer public drafts that expand one thread at a time:
 - [The Worker Keeps Changing](posts/42-system-critique-the-worker-keeps-changing.md) — system critique: why constant staff turnover undermines support, and what funders and services can do about it
 - [Support Follows the Person, Not the Building](posts/43-housing-economics-support-follows-the-person.md) — housing economics: why tying support to one building wastes money, and why support that moves with the person works better
 - [Don't Hand Out Labels](posts/44-ai-ethics-dont-hand-out-labels.md) — AI ethics: why a support tool should help with what someone is facing instead of guessing a diagnosis from their words
+- [Hull Speed](posts/45-boat-living-hull-speed.md) — boat living: why an old displacement hull has a natural pace, why pushing past it wastes effort, and what that says about recovery and support
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
