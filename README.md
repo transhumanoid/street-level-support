@@ -112,8 +112,9 @@ Longer public drafts that expand one thread at a time:
 - [Leave the Door Open](posts/41-support-work-philosophy-leave-the-door-open.md) — support work philosophy: why people who drift away from help should be welcomed back without penalty, and what that looks like in practice
 - [The Worker Keeps Changing](posts/42-system-critique-the-worker-keeps-changing.md) — system critique: why constant staff turnover undermines support, and what funders and services can do about it
 - [Support Follows the Person, Not the Building](posts/43-housing-economics-support-follows-the-person.md) — housing economics: why tying support to one building wastes money, and why support that moves with the person works better
+- [Don't Hand Out Labels](posts/44-ai-ethics-dont-hand-out-labels.md) — AI ethics: why a support tool should help with what someone is facing instead of guessing a diagnosis from their words
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
