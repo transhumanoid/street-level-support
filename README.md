@@ -124,8 +124,9 @@ Longer public drafts that expand one thread at a time:
 - [Keep the Home During a Hospital Stay](posts/53-housing-economics-keep-the-home-during-a-hospital-stay.md) — housing economics: why people lose their homes while they're in hospital or rehab, and the cheap fixes that stop it
 - [Build It for the Phone People Actually Have](posts/54-ai-ethics-build-it-for-the-phone-people-have.md) — AI ethics: why AI support tools should work on old phones, with little data, no account, and plain words
 - [Check the Anchor Twice](posts/55-boat-living-check-the-anchor-twice.md) — boat living: why an anchor that looks fine needs a second check, and what that teaches about quiet follow-up in support work
+- [Say What Happens Next](posts/56-support-work-philosophy-say-what-happens-next.md) — support work philosophy: why telling people the next step and when they will hear back, even with no news, is part of the support
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
