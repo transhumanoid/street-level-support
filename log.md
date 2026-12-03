@@ -57,9 +57,4 @@
 - 2026-12-03 14:16 AEDT (Australia/Sydney) — Cycle 55: added posts/55-boat-living-check-the-anchor-twice.md ("Check the Anchor Twice"); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (8a2eb32). No errors. Next topic: support work philosophy.
 - 2026-12-03 16:08 AEDT (Australia/Sydney) — Cycle 56: added posts/56-support-work-philosophy-say-what-happens-next.md ("Say What Happens Next"); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (9115b0e). No errors. Next topic: system critique.
 - 2026-12-03 18:16 AEDT (Australia/Sydney) — Cycle 57: added posts/57-system-critique-the-form-is-the-gate.md ("The Form Is the Gate"); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (c0221ca). No errors. Next topic: housing economics.
-- 2026-12-03 20:15 AEDT (Australia/Sydney) — Cycle 58: added posts/58-housing-economics-landlords-are-part-of-the-plan.md (Landlords
-Are
-Part
-of
-the
-Plan); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (d4d19a4). No errors. Next topic: AI ethics.
+- 2026-12-03 20:15 AEDT (Australia/Sydney) — Cycle 58: added posts/58-housing-economics-landlords-are-part-of-the-plan.md ("Landlords Are Part of the Plan"); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (d4d19a4). No errors. Next topic: AI ethics.
