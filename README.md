@@ -129,8 +129,9 @@ Longer public drafts that expand one thread at a time:
 - [Landlords Are Part of the Plan](posts/58-housing-economics-landlords-are-part-of-the-plan.md) — housing economics: why giving landlords a real contact and quick backup keeps tenancies going and costs less than starting over
 - [Ask Before You Watch](posts/59-ai-ethics-ask-before-you-watch.md) — AI ethics: why support tools should never quietly monitor people, and how to ask for consent in plain words
 - [Know Your Safe Harbour](posts/60-boat-living-know-your-safe-harbour.md) — boat living: why sailors pick a fallback harbour before they leave, and why crisis plans are best made on a calm day with the person they're for
+- [Let People Say No](posts/61-support-work-philosophy-let-people-say-no.md) — support work philosophy: why a respected "no" today keeps the door open for a "yes" later
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
