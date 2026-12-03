@@ -126,8 +126,9 @@ Longer public drafts that expand one thread at a time:
 - [Check the Anchor Twice](posts/55-boat-living-check-the-anchor-twice.md) — boat living: why an anchor that looks fine needs a second check, and what that teaches about quiet follow-up in support work
 - [Say What Happens Next](posts/56-support-work-philosophy-say-what-happens-next.md) — support work philosophy: why telling people the next step and when they will hear back, even with no news, is part of the support
 - [The Form Is the Gate](posts/57-system-critique-the-form-is-the-gate.md) — system critique: why long forms and ID requirements keep out the people who most need help, and how to start help first
+- [Landlords Are Part of the Plan](posts/58-housing-economics-landlords-are-part-of-the-plan.md) — housing economics: why giving landlords a real contact and quick backup keeps tenancies going and costs less than starting over
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
