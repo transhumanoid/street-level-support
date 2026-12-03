@@ -132,8 +132,9 @@ Longer public drafts that expand one thread at a time:
 - [Let People Say No](posts/61-support-work-philosophy-let-people-say-no.md) — support work philosophy: why a respected "no" today keeps the door open for a "yes" later
 - [Funded One Year at a Time](posts/62-system-critique-funded-one-year-at-a-time.md) — system critique: how short funding cycles quietly break the trust that support depends on
 - [A Kettle and a Bed](posts/63-housing-economics-a-kettle-and-a-bed.md) — housing economics: why small move-in costs like a bed and a fridge protect the much bigger cost of a home
+- [Tell People Before It Changes](posts/64-ai-ethics-tell-people-before-it-changes.md) — AI ethics: why support tools should give notice before they change or close, and never leave people without somewhere else to go
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
