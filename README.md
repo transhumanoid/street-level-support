@@ -125,8 +125,9 @@ Longer public drafts that expand one thread at a time:
 - [Build It for the Phone People Actually Have](posts/54-ai-ethics-build-it-for-the-phone-people-have.md) — AI ethics: why AI support tools should work on old phones, with little data, no account, and plain words
 - [Check the Anchor Twice](posts/55-boat-living-check-the-anchor-twice.md) — boat living: why an anchor that looks fine needs a second check, and what that teaches about quiet follow-up in support work
 - [Say What Happens Next](posts/56-support-work-philosophy-say-what-happens-next.md) — support work philosophy: why telling people the next step and when they will hear back, even with no news, is part of the support
+- [The Form Is the Gate](posts/57-system-critique-the-form-is-the-gate.md) — system critique: why long forms and ID requirements keep out the people who most need help, and how to start help first
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
