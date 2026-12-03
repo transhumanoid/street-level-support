@@ -122,8 +122,9 @@ Longer public drafts that expand one thread at a time:
 - [Endings Matter Too](posts/51-support-work-philosophy-endings-matter.md) — support work philosophy: why the way support finishes matters, and how to end it without leaving people stranded
 - [Every Door Is the Wrong Door](posts/52-system-critique-every-door-is-the-wrong-door.md) — system critique: how services that each say "not us, go there first" leave people with more than one need with nowhere to go
 - [Keep the Home During a Hospital Stay](posts/53-housing-economics-keep-the-home-during-a-hospital-stay.md) — housing economics: why people lose their homes while they're in hospital or rehab, and the cheap fixes that stop it
+- [Build It for the Phone People Actually Have](posts/54-ai-ethics-build-it-for-the-phone-people-have.md) — AI ethics: why AI support tools should work on old phones, with little data, no account, and plain words
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
