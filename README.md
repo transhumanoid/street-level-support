@@ -130,8 +130,9 @@ Longer public drafts that expand one thread at a time:
 - [Ask Before You Watch](posts/59-ai-ethics-ask-before-you-watch.md) — AI ethics: why support tools should never quietly monitor people, and how to ask for consent in plain words
 - [Know Your Safe Harbour](posts/60-boat-living-know-your-safe-harbour.md) — boat living: why sailors pick a fallback harbour before they leave, and why crisis plans are best made on a calm day with the person they're for
 - [Let People Say No](posts/61-support-work-philosophy-let-people-say-no.md) — support work philosophy: why a respected "no" today keeps the door open for a "yes" later
+- [Funded One Year at a Time](posts/62-system-critique-funded-one-year-at-a-time.md) — system critique: how short funding cycles quietly break the trust that support depends on
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
