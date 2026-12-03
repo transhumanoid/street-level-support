@@ -133,8 +133,9 @@ Longer public drafts that expand one thread at a time:
 - [Funded One Year at a Time](posts/62-system-critique-funded-one-year-at-a-time.md) — system critique: how short funding cycles quietly break the trust that support depends on
 - [A Kettle and a Bed](posts/63-housing-economics-a-kettle-and-a-bed.md) — housing economics: why small move-in costs like a bed and a fridge protect the much bigger cost of a home
 - [Tell People Before It Changes](posts/64-ai-ethics-tell-people-before-it-changes.md) — AI ethics: why support tools should give notice before they change or close, and never leave people without somewhere else to go
+- [Always Have a Way Home](posts/65-boat-living-always-have-a-way-home.md) — boat living: why every system on an old boat needs a simple backup, and why the same goes for the people we support
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
