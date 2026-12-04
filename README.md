@@ -145,8 +145,9 @@ Longer public drafts that expand one thread at a time:
 - [Plain Words for Hard Days](posts/74-ai-ethics-plain-words-for-hard-days.md) — AI ethics: why a support tool should talk in short, plain sentences a stressed, tired person can follow, and how to check that it does
 - [Label Every Wire](posts/75-boat-living-label-every-wire.md) — boat living: why the electric conversion on an old timber boat is built so anyone can trace, test and fix it, and what that teaches about systems people depend on
 - [Write Notes They Could Read](posts/76-support-work-philosophy-write-notes-they-could-read.md) — support work philosophy: why case notes should be written as if the person they describe will read them, and how that changes the work
+- [Send the Right Person](posts/77-system-critique-send-the-right-person.md) — system critique: why a mental health crisis call usually gets police or an ambulance, and what changes when a trained support worker can go instead
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
