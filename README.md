@@ -140,8 +140,9 @@ Longer public drafts that expand one thread at a time:
 - [Test It on the Hard Nights](posts/69-ai-ethics-test-it-on-the-hard-nights.md) — AI ethics: why support tools should be tested on the hardest conversations, with people who have lived them, before anyone relies on them
 - [Know What's Left in the Batteries](posts/70-boat-living-know-whats-left-in-the-batteries.md) — boat living: why an electric boat runs on an honest energy budget, and why people and services need one too
 - [Start With the Practical Thing](posts/71-support-work-philosophy-start-with-the-practical-thing.md) — support work philosophy: why helping with the urgent everyday problem first, like a phone, a meal or ID, is often where real support starts
+- [A Waitlist Is Not Care](posts/72-system-critique-a-waitlist-is-not-care.md) — system critique: why long waits for mental health help let problems grow, and why the wait itself ends up costing more
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
