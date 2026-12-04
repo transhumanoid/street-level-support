@@ -134,8 +134,9 @@ Longer public drafts that expand one thread at a time:
 - [A Kettle and a Bed](posts/63-housing-economics-a-kettle-and-a-bed.md) — housing economics: why small move-in costs like a bed and a fridge protect the much bigger cost of a home
 - [Tell People Before It Changes](posts/64-ai-ethics-tell-people-before-it-changes.md) — AI ethics: why support tools should give notice before they change or close, and never leave people without somewhere else to go
 - [Always Have a Way Home](posts/65-boat-living-always-have-a-way-home.md) — boat living: why every system on an old boat needs a simple backup, and why the same goes for the people we support
+- [Look After the Worker Too](posts/66-support-work-philosophy-look-after-the-worker-too.md) — support work philosophy: why tired, unsupported workers can't keep turning up for people, and what helps them last
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
