@@ -143,8 +143,9 @@ Longer public drafts that expand one thread at a time:
 - [A Waitlist Is Not Care](posts/72-system-critique-a-waitlist-is-not-care.md) — system critique: why long waits for mental health help let problems grow, and why the wait itself ends up costing more
 - [Rules That Keep People Out](posts/73-housing-economics-rules-that-keep-people-out.md) — housing economics: how entry rules like no pets, no partners, or prove you're sober first leave people outside longer, and why that costs more
 - [Plain Words for Hard Days](posts/74-ai-ethics-plain-words-for-hard-days.md) — AI ethics: why a support tool should talk in short, plain sentences a stressed, tired person can follow, and how to check that it does
+- [Label Every Wire](posts/75-boat-living-label-every-wire.md) — boat living: why the electric conversion on an old timber boat is built so anyone can trace, test and fix it, and what that teaches about systems people depend on
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
