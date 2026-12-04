@@ -142,8 +142,9 @@ Longer public drafts that expand one thread at a time:
 - [Start With the Practical Thing](posts/71-support-work-philosophy-start-with-the-practical-thing.md) — support work philosophy: why helping with the urgent everyday problem first, like a phone, a meal or ID, is often where real support starts
 - [A Waitlist Is Not Care](posts/72-system-critique-a-waitlist-is-not-care.md) — system critique: why long waits for mental health help let problems grow, and why the wait itself ends up costing more
 - [Rules That Keep People Out](posts/73-housing-economics-rules-that-keep-people-out.md) — housing economics: how entry rules like no pets, no partners, or prove you're sober first leave people outside longer, and why that costs more
+- [Plain Words for Hard Days](posts/74-ai-ethics-plain-words-for-hard-days.md) — AI ethics: why a support tool should talk in short, plain sentences a stressed, tired person can follow, and how to check that it does
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
