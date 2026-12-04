@@ -137,8 +137,9 @@ Longer public drafts that expand one thread at a time:
 - [Look After the Worker Too](posts/66-support-work-philosophy-look-after-the-worker-too.md) — support work philosophy: why tired, unsupported workers can't keep turning up for people, and what helps them last
 - [The Gap at Eighteen](posts/67-system-critique-the-gap-at-eighteen.md) — system critique: why young people fall through the gap between youth and adult services, and how to build a bridge instead of a cliff
 - [Reward the Steps, Not Just the Finish](posts/68-housing-economics-reward-the-steps-not-just-the-finish.md) — housing economics: why small, quick rewards for progress (contingency management) cost little next to the bills that come from losing a home
+- [Test It on the Hard Nights](posts/69-ai-ethics-test-it-on-the-hard-nights.md) — AI ethics: why support tools should be tested on the hardest conversations, with people who have lived them, before anyone relies on them
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
