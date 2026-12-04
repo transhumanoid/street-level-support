@@ -135,8 +135,9 @@ Longer public drafts that expand one thread at a time:
 - [Tell People Before It Changes](posts/64-ai-ethics-tell-people-before-it-changes.md) — AI ethics: why support tools should give notice before they change or close, and never leave people without somewhere else to go
 - [Always Have a Way Home](posts/65-boat-living-always-have-a-way-home.md) — boat living: why every system on an old boat needs a simple backup, and why the same goes for the people we support
 - [Look After the Worker Too](posts/66-support-work-philosophy-look-after-the-worker-too.md) — support work philosophy: why tired, unsupported workers can't keep turning up for people, and what helps them last
+- [The Gap at Eighteen](posts/67-system-critique-the-gap-at-eighteen.md) — system critique: why young people fall through the gap between youth and adult services, and how to build a bridge instead of a cliff
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
