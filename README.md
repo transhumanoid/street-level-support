@@ -139,8 +139,9 @@ Longer public drafts that expand one thread at a time:
 - [Reward the Steps, Not Just the Finish](posts/68-housing-economics-reward-the-steps-not-just-the-finish.md) — housing economics: why small, quick rewards for progress (contingency management) cost little next to the bills that come from losing a home
 - [Test It on the Hard Nights](posts/69-ai-ethics-test-it-on-the-hard-nights.md) — AI ethics: why support tools should be tested on the hardest conversations, with people who have lived them, before anyone relies on them
 - [Know What's Left in the Batteries](posts/70-boat-living-know-whats-left-in-the-batteries.md) — boat living: why an electric boat runs on an honest energy budget, and why people and services need one too
+- [Start With the Practical Thing](posts/71-support-work-philosophy-start-with-the-practical-thing.md) — support work philosophy: why helping with the urgent everyday problem first, like a phone, a meal or ID, is often where real support starts
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
