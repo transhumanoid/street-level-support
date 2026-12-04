@@ -141,8 +141,9 @@ Longer public drafts that expand one thread at a time:
 - [Know What's Left in the Batteries](posts/70-boat-living-know-whats-left-in-the-batteries.md) — boat living: why an electric boat runs on an honest energy budget, and why people and services need one too
 - [Start With the Practical Thing](posts/71-support-work-philosophy-start-with-the-practical-thing.md) — support work philosophy: why helping with the urgent everyday problem first, like a phone, a meal or ID, is often where real support starts
 - [A Waitlist Is Not Care](posts/72-system-critique-a-waitlist-is-not-care.md) — system critique: why long waits for mental health help let problems grow, and why the wait itself ends up costing more
+- [Rules That Keep People Out](posts/73-housing-economics-rules-that-keep-people-out.md) — housing economics: how entry rules like no pets, no partners, or prove you're sober first leave people outside longer, and why that costs more
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
