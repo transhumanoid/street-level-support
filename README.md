@@ -153,8 +153,9 @@ Longer public drafts that expand one thread at a time:
 - [Nobody Gets Credit for the Crisis That Didn't Happen](posts/82-system-critique-nobody-gets-credit-for-the-crisis-that-didnt-happen.md) — system critique: why prevention work is so easy to cut, and how to make the quiet wins visible
 - [The Cost of Moving In](posts/83-housing-economics-the-cost-of-moving-in.md) — housing economics: why the bond, the first rent and a few basics can stop someone getting a home, and why small flexible funds pay for themselves
 - [Don't Keep People Talking](posts/84-ai-ethics-dont-keep-people-talking.md) — AI ethics: why a support tool should never be built to hold people's attention, and should help them log off and get on with their day
+- [Work With the Tide](posts/85-boat-living-work-with-the-tide.md) — boat living: why good boat handling means timing things with the tide instead of fighting it, and why support works better when it fits people's rhythms instead of office hours
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
