@@ -148,8 +148,9 @@ Longer public drafts that expand one thread at a time:
 - [Send the Right Person](posts/77-system-critique-send-the-right-person.md) — system critique: why a mental health crisis call usually gets police or an ambulance, and what changes when a trained support worker can go instead
 - [Let People Choose the Place](posts/78-housing-economics-let-people-choose-the-place.md) — housing economics: why offering people a say in where they live keeps more tenancies going than handing them the first empty unit
 - [Show Your Working](posts/79-ai-ethics-show-your-working.md) — AI ethics: why a support tool should say in plain words why it suggested something, so people can check it, question it, and say no
+- [Carry the Right Spares](posts/80-boat-living-carry-the-right-spares.md) — boat living: why an old electric boat carries a few well-chosen spares and the know-how to fit them, and what that says about backup plans in support services
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
