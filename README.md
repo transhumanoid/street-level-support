@@ -150,8 +150,9 @@ Longer public drafts that expand one thread at a time:
 - [Show Your Working](posts/79-ai-ethics-show-your-working.md) — AI ethics: why a support tool should say in plain words why it suggested something, so people can check it, question it, and say no
 - [Carry the Right Spares](posts/80-boat-living-carry-the-right-spares.md) — boat living: why an old electric boat carries a few well-chosen spares and the know-how to fit them, and what that says about backup plans in support services
 - [Know the Local Map](posts/81-support-work-philosophy-know-the-local-map.md) — support work philosophy: why a good support worker knows exactly where to get a free meal, a shower, a phone charge or a doctor nearby, and keeps that knowledge current
+- [Nobody Gets Credit for the Crisis That Didn't Happen](posts/82-system-critique-nobody-gets-credit-for-the-crisis-that-didnt-happen.md) — system critique: why prevention work is so easy to cut, and how to make the quiet wins visible
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
