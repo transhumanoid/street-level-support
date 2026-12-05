@@ -155,8 +155,9 @@ Longer public drafts that expand one thread at a time:
 - [Don't Keep People Talking](posts/84-ai-ethics-dont-keep-people-talking.md) — AI ethics: why a support tool should never be built to hold people's attention, and should help them log off and get on with their day
 - [Work With the Tide](posts/85-boat-living-work-with-the-tide.md) — boat living: why good boat handling means timing things with the tide instead of fighting it, and why support works better when it fits people's rhythms instead of office hours
 - [Be the Same Person Every Time](posts/86-support-work-philosophy-be-the-same-person-every-time.md) — support work philosophy: why steady, predictable support builds trust faster than clever interventions, and how to stay consistent on hard days
+- [When Safety Rules Stop the Help](posts/87-system-critique-when-safety-rules-stop-the-help.md) — system critique: how rules written to avoid blame can end up blocking the help they were meant to protect, and how to check whether a rule is really keeping anyone safe
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
