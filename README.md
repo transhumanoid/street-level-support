@@ -152,8 +152,9 @@ Longer public drafts that expand one thread at a time:
 - [Know the Local Map](posts/81-support-work-philosophy-know-the-local-map.md) — support work philosophy: why a good support worker knows exactly where to get a free meal, a shower, a phone charge or a doctor nearby, and keeps that knowledge current
 - [Nobody Gets Credit for the Crisis That Didn't Happen](posts/82-system-critique-nobody-gets-credit-for-the-crisis-that-didnt-happen.md) — system critique: why prevention work is so easy to cut, and how to make the quiet wins visible
 - [The Cost of Moving In](posts/83-housing-economics-the-cost-of-moving-in.md) — housing economics: why the bond, the first rent and a few basics can stop someone getting a home, and why small flexible funds pay for themselves
+- [Don't Keep People Talking](posts/84-ai-ethics-dont-keep-people-talking.md) — AI ethics: why a support tool should never be built to hold people's attention, and should help them log off and get on with their day
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
