@@ -147,8 +147,9 @@ Longer public drafts that expand one thread at a time:
 - [Write Notes They Could Read](posts/76-support-work-philosophy-write-notes-they-could-read.md) — support work philosophy: why case notes should be written as if the person they describe will read them, and how that changes the work
 - [Send the Right Person](posts/77-system-critique-send-the-right-person.md) — system critique: why a mental health crisis call usually gets police or an ambulance, and what changes when a trained support worker can go instead
 - [Let People Choose the Place](posts/78-housing-economics-let-people-choose-the-place.md) — housing economics: why offering people a say in where they live keeps more tenancies going than handing them the first empty unit
+- [Show Your Working](posts/79-ai-ethics-show-your-working.md) — AI ethics: why a support tool should say in plain words why it suggested something, so people can check it, question it, and say no
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
