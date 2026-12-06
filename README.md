@@ -165,8 +165,9 @@ Longer public drafts that expand one thread at a time:
 - [Never Sell What People Share](posts/94-ai-ethics-never-sell-what-people-share.md) — AI ethics: why a support tool must never turn what people tell it on their worst nights into ads, profiles or a product to sell
 - [Come Alongside Slowly](posts/95-boat-living-come-alongside-slowly.md) — boat living: why you bring a boat into a dock no faster than you'd be happy to hit it, and what that teaches about arriving anywhere
 - [Ask About the Good Things Too](posts/96-support-work-philosophy-ask-about-the-good-things-too.md) — support work philosophy: why asking what someone is good at, and what's going right, matters as much as asking what's wrong
+- [Paperwork Time Is Not Care Time](posts/97-system-critique-paperwork-time-is-not-care-time.md) — system critique: how the hours workers spend on forms, notes and reports quietly come out of the time meant for people
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
