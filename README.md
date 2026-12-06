@@ -163,8 +163,9 @@ Longer public drafts that expand one thread at a time:
 - [Cutting the Cheap Help First](posts/92-system-critique-cutting-the-cheap-help-first.md) — system critique: why budget cuts often hit drop-ins, outreach and peer workers first, and how that pushes people toward the most expensive help there is
 - [Count the Years, Not the Months](posts/93-housing-economics-count-the-years-not-the-months.md) — housing economics: why judging Housing First on a one-year budget misses most of its value, and why the real savings show up over years
 - [Never Sell What People Share](posts/94-ai-ethics-never-sell-what-people-share.md) — AI ethics: why a support tool must never turn what people tell it on their worst nights into ads, profiles or a product to sell
+- [Come Alongside Slowly](posts/95-boat-living-come-alongside-slowly.md) — boat living: why you bring a boat into a dock no faster than you'd be happy to hit it, and what that teaches about arriving anywhere
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
