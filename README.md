@@ -166,8 +166,9 @@ Longer public drafts that expand one thread at a time:
 - [Come Alongside Slowly](posts/95-boat-living-come-alongside-slowly.md) — boat living: why you bring a boat into a dock no faster than you'd be happy to hit it, and what that teaches about arriving anywhere
 - [Ask About the Good Things Too](posts/96-support-work-philosophy-ask-about-the-good-things-too.md) — support work philosophy: why asking what someone is good at, and what's going right, matters as much as asking what's wrong
 - [Paperwork Time Is Not Care Time](posts/97-system-critique-paperwork-time-is-not-care-time.md) — system critique: how the hours workers spend on forms, notes and reports quietly come out of the time meant for people
+- [Don't Punish the First Pay Cheque](posts/98-housing-economics-dont-punish-the-first-pay-cheque.md) — housing economics: why rent and support rules that snatch back help the moment someone starts earning can push them back toward losing their home
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
