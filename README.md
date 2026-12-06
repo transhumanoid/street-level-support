@@ -161,8 +161,9 @@ Longer public drafts that expand one thread at a time:
 - [Fresh Water Sets the Pace](posts/90-boat-living-fresh-water-sets-the-pace.md) — boat living: why fresh water, not fuel or food, is often the real limit on a boat, and what living by a full tank teaches about knowing your own limits
 - [When Someone Is Angry, Stay Calm and Stay](posts/91-support-work-philosophy-when-someone-is-angry.md) — support work philosophy: why anger is often fear or exhaustion underneath, and how a worker can stay steady, keep everyone safe and not walk away
 - [Cutting the Cheap Help First](posts/92-system-critique-cutting-the-cheap-help-first.md) — system critique: why budget cuts often hit drop-ins, outreach and peer workers first, and how that pushes people toward the most expensive help there is
+- [Count the Years, Not the Months](posts/93-housing-economics-count-the-years-not-the-months.md) — housing economics: why judging Housing First on a one-year budget misses most of its value, and why the real savings show up over years
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
