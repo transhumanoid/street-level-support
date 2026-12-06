@@ -168,8 +168,9 @@ Longer public drafts that expand one thread at a time:
 - [Paperwork Time Is Not Care Time](posts/97-system-critique-paperwork-time-is-not-care-time.md) — system critique: how the hours workers spend on forms, notes and reports quietly come out of the time meant for people
 - [Don't Punish the First Pay Cheque](posts/98-housing-economics-dont-punish-the-first-pay-cheque.md) — housing economics: why rent and support rules that snatch back help the moment someone starts earning can push them back toward losing their home
 - [Let People Correct the Record](posts/99-ai-ethics-let-people-correct-the-record.md) — AI ethics: why people should be able to see what a support tool has noted about them, and fix it when it's wrong
+- [Listen for New Noises](posts/100-boat-living-listen-for-new-noises.md) — Boat living: why a new creak, hum or drip is worth stopping for, and what that teaches about noticing early
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
