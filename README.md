@@ -158,8 +158,9 @@ Longer public drafts that expand one thread at a time:
 - [When Safety Rules Stop the Help](posts/87-system-critique-when-safety-rules-stop-the-help.md) — system critique: how rules written to avoid blame can end up blocking the help they were meant to protect, and how to check whether a rule is really keeping anyone safe
 - [When the Neighbours Complain](posts/88-housing-economics-when-the-neighbours-complain.md) — housing economics: why a few neighbour complaints shouldn't be the fast road to eviction, and how early, practical help keeps both the tenancy and the street calmer
 - [Same Care for Every Voice](posts/89-ai-ethics-same-care-for-every-voice.md) — AI ethics: why a support tool should give the same care to people who write in slang, broken English or text-speak, and how to check that it does
+- [Fresh Water Sets the Pace](posts/90-boat-living-fresh-water-sets-the-pace.md) — boat living: why fresh water, not fuel or food, is often the real limit on a boat, and what living by a full tank teaches about knowing your own limits
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
