@@ -164,8 +164,9 @@ Longer public drafts that expand one thread at a time:
 - [Count the Years, Not the Months](posts/93-housing-economics-count-the-years-not-the-months.md) — housing economics: why judging Housing First on a one-year budget misses most of its value, and why the real savings show up over years
 - [Never Sell What People Share](posts/94-ai-ethics-never-sell-what-people-share.md) — AI ethics: why a support tool must never turn what people tell it on their worst nights into ads, profiles or a product to sell
 - [Come Alongside Slowly](posts/95-boat-living-come-alongside-slowly.md) — boat living: why you bring a boat into a dock no faster than you'd be happy to hit it, and what that teaches about arriving anywhere
+- [Ask About the Good Things Too](posts/96-support-work-philosophy-ask-about-the-good-things-too.md) — support work philosophy: why asking what someone is good at, and what's going right, matters as much as asking what's wrong
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
