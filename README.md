@@ -172,8 +172,9 @@ Longer public drafts that expand one thread at a time:
 - [Walk Them to the Door](posts/101-support-work-philosophy-walk-them-to-the-door.md) — Support work philosophy: why handing someone a phone number is not the same as helping them get there, and how a warm handover works
 - [The Emergency Room Is Not a Front Door](posts/102-system-critique-the-emergency-room-is-not-a-front-door.md) — System critique: why so many people in distress end up in hospital emergency departments, and what it would take to give them somewhere better to go
 - [Release Day Needs an Address](posts/103-housing-economics-release-day-needs-an-address.md) — Housing economics: why people leaving prison, hospital or care without a home tend to cycle straight back, and why sorting the address first is the cheaper choice
+- [Speak the Language People Use](posts/104-ai-ethics-speak-the-language-people-use.md) — AI ethics: why a support tool that only works well in one language, or one way of talking, quietly leaves people out, and what to build instead
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
