@@ -178,8 +178,9 @@ Longer public drafts that expand one thread at a time:
 - [Ask the People Who Use It](posts/107-system-critique-ask-the-people-who-use-it.md) — System critique: why services designed without the people who rely on them keep missing the obvious, and how to bring those voices in
 - [Bring the Dog](posts/108-housing-economics-bring-the-dog.md) — Housing economics: why people turn down a bed when their pet, partner or belongings aren't welcome, and how saying yes keeps more people housed
 - [Leave Room for Silence](posts/109-ai-ethics-leave-room-for-silence.md) — AI ethics: why a support tool that rushes to fill every pause pushes people along, and how leaving space lets them say the thing that matters
+- [Reef Early](posts/110-boat-living-reef-early.md) — Boat living: why sailors shorten sail before the wind arrives, and why asking for help before a crisis works the same way
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
