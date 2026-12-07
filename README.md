@@ -176,8 +176,9 @@ Longer public drafts that expand one thread at a time:
 - [Teach Someone Else to Steer](posts/105-boat-living-teach-someone-else-to-steer.md) — Boat living: why a boat that only one person can run is a risk, and why support services shouldn't rest on one worker either
 - [Sit Down, Don't Stand Over](posts/106-support-work-philosophy-sit-down-dont-stand-over.md) — Support work philosophy: why where you sit, how you stand, and who holds the clipboard shape whether people feel helped or handled
 - [Ask the People Who Use It](posts/107-system-critique-ask-the-people-who-use-it.md) — System critique: why services designed without the people who rely on them keep missing the obvious, and how to bring those voices in
+- [Bring the Dog](posts/108-housing-economics-bring-the-dog.md) — Housing economics: why people turn down a bed when their pet, partner or belongings aren't welcome, and how saying yes keeps more people housed
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
