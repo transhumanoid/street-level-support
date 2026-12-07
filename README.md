@@ -175,8 +175,9 @@ Longer public drafts that expand one thread at a time:
 - [Speak the Language People Use](posts/104-ai-ethics-speak-the-language-people-use.md) — AI ethics: why a support tool that only works well in one language, or one way of talking, quietly leaves people out, and what to build instead
 - [Teach Someone Else to Steer](posts/105-boat-living-teach-someone-else-to-steer.md) — Boat living: why a boat that only one person can run is a risk, and why support services shouldn't rest on one worker either
 - [Sit Down, Don't Stand Over](posts/106-support-work-philosophy-sit-down-dont-stand-over.md) — Support work philosophy: why where you sit, how you stand, and who holds the clipboard shape whether people feel helped or handled
+- [Ask the People Who Use It](posts/107-system-critique-ask-the-people-who-use-it.md) — System critique: why services designed without the people who rely on them keep missing the obvious, and how to bring those voices in
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
