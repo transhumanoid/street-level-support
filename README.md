@@ -174,8 +174,9 @@ Longer public drafts that expand one thread at a time:
 - [Release Day Needs an Address](posts/103-housing-economics-release-day-needs-an-address.md) — Housing economics: why people leaving prison, hospital or care without a home tend to cycle straight back, and why sorting the address first is the cheaper choice
 - [Speak the Language People Use](posts/104-ai-ethics-speak-the-language-people-use.md) — AI ethics: why a support tool that only works well in one language, or one way of talking, quietly leaves people out, and what to build instead
 - [Teach Someone Else to Steer](posts/105-boat-living-teach-someone-else-to-steer.md) — Boat living: why a boat that only one person can run is a risk, and why support services shouldn't rest on one worker either
+- [Sit Down, Don't Stand Over](posts/106-support-work-philosophy-sit-down-dont-stand-over.md) — Support work philosophy: why where you sit, how you stand, and who holds the clipboard shape whether people feel helped or handled
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
