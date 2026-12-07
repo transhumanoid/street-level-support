@@ -180,8 +180,9 @@ Longer public drafts that expand one thread at a time:
 - [Leave Room for Silence](posts/109-ai-ethics-leave-room-for-silence.md) — AI ethics: why a support tool that rushes to fill every pause pushes people along, and how leaving space lets them say the thing that matters
 - [Reef Early](posts/110-boat-living-reef-early.md) — Boat living: why sailors shorten sail before the wind arrives, and why asking for help before a crisis works the same way
 - [Remember the Name](posts/111-support-work-philosophy-remember-the-name.md) — Support work philosophy: why remembering someone's name and the small details of their life is where trust starts
+- [No Money for the Bus Fare](posts/112-system-critique-no-money-for-the-bus-fare.md) — System critique: why services that refuse small, cheap help often end up paying for the big, expensive crisis instead
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
