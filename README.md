@@ -170,8 +170,9 @@ Longer public drafts that expand one thread at a time:
 - [Let People Correct the Record](posts/99-ai-ethics-let-people-correct-the-record.md) — AI ethics: why people should be able to see what a support tool has noted about them, and fix it when it's wrong
 - [Listen for New Noises](posts/100-boat-living-listen-for-new-noises.md) — Boat living: why a new creak, hum or drip is worth stopping for, and what that teaches about noticing early
 - [Walk Them to the Door](posts/101-support-work-philosophy-walk-them-to-the-door.md) — Support work philosophy: why handing someone a phone number is not the same as helping them get there, and how a warm handover works
+- [The Emergency Room Is Not a Front Door](posts/102-system-critique-the-emergency-room-is-not-a-front-door.md) — System critique: why so many people in distress end up in hospital emergency departments, and what it would take to give them somewhere better to go
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
