@@ -179,8 +179,9 @@ Longer public drafts that expand one thread at a time:
 - [Bring the Dog](posts/108-housing-economics-bring-the-dog.md) — Housing economics: why people turn down a bed when their pet, partner or belongings aren't welcome, and how saying yes keeps more people housed
 - [Leave Room for Silence](posts/109-ai-ethics-leave-room-for-silence.md) — AI ethics: why a support tool that rushes to fill every pause pushes people along, and how leaving space lets them say the thing that matters
 - [Reef Early](posts/110-boat-living-reef-early.md) — Boat living: why sailors shorten sail before the wind arrives, and why asking for help before a crisis works the same way
+- [Remember the Name](posts/111-support-work-philosophy-remember-the-name.md) — Support work philosophy: why remembering someone's name and the small details of their life is where trust starts
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
