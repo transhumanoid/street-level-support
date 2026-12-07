@@ -177,8 +177,9 @@ Longer public drafts that expand one thread at a time:
 - [Sit Down, Don't Stand Over](posts/106-support-work-philosophy-sit-down-dont-stand-over.md) — Support work philosophy: why where you sit, how you stand, and who holds the clipboard shape whether people feel helped or handled
 - [Ask the People Who Use It](posts/107-system-critique-ask-the-people-who-use-it.md) — System critique: why services designed without the people who rely on them keep missing the obvious, and how to bring those voices in
 - [Bring the Dog](posts/108-housing-economics-bring-the-dog.md) — Housing economics: why people turn down a bed when their pet, partner or belongings aren't welcome, and how saying yes keeps more people housed
+- [Leave Room for Silence](posts/109-ai-ethics-leave-room-for-silence.md) — AI ethics: why a support tool that rushes to fill every pause pushes people along, and how leaving space lets them say the thing that matters
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
