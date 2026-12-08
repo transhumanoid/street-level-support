@@ -191,8 +191,9 @@ Longer public drafts that expand one thread at a time:
 - [Let Couples Stay Together](posts/118-housing-economics-let-couples-stay-together.md) — housing economics: why shelters and housing offers that split up couples get turned down, and how making room for partners keeps more people inside
 - [Say What It Can't Do](posts/119-ai-ethics-say-what-it-cant-do.md) — AI ethics: why support tools should be honest up front about their limits, and how clear limits make people trust the rest
 - [Test It at the Dock First](posts/120-boat-living-test-it-at-the-dock-first.md) — boat living: why changes on a boat get tested tied up at the dock, and why services should trial changes small and safely before switching them on for everyone
+- [Let Them Set the Pace](posts/121-support-work-philosophy-let-them-set-the-pace.md) — support work philosophy: why trust grows at the person's speed, not the service's, and how workers can follow rather than push
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
