@@ -183,8 +183,9 @@ Longer public drafts that expand one thread at a time:
 - [No Money for the Bus Fare](posts/112-system-critique-no-money-for-the-bus-fare.md) — System critique: why services that refuse small, cheap help often end up paying for the big, expensive crisis instead
 - [Fix It Fast](posts/113-housing-economics-fix-it-fast.md) — Housing economics: why quick repairs and simple maintenance help keep tenancies alive, and cost far less than losing a home
 - [Make It Easy to Leave](posts/114-ai-ethics-make-it-easy-to-leave.md) — AI ethics: why a mental health support tool should let people stop, take their data with them, or delete it, without pressure or tricks
+- [Know Where the Seacocks Are](posts/115-boat-living-know-where-the-seacocks-are.md) — boat living: why you should be able to find every way water can get into the boat in the dark, and why support services need the same kind of quick off-switch when something goes wrong
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
