@@ -192,8 +192,9 @@ Longer public drafts that expand one thread at a time:
 - [Say What It Can't Do](posts/119-ai-ethics-say-what-it-cant-do.md) — AI ethics: why support tools should be honest up front about their limits, and how clear limits make people trust the rest
 - [Test It at the Dock First](posts/120-boat-living-test-it-at-the-dock-first.md) — boat living: why changes on a boat get tested tied up at the dock, and why services should trial changes small and safely before switching them on for everyone
 - [Let Them Set the Pace](posts/121-support-work-philosophy-let-them-set-the-pace.md) — support work philosophy: why trust grows at the person's speed, not the service's, and how workers can follow rather than push
+- [The Postcode Lottery](posts/122-system-critique-the-postcode-lottery.md) — system critique: why the help someone gets often depends on where they live rather than what they need, and what fairer services would look like
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
