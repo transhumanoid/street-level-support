@@ -187,7 +187,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Hold the Hope for Them](posts/116-support-work-philosophy-hold-the-hope.md) — support work philosophy: why a support worker sometimes has to carry hope for a person who can't carry it themselves right now, and how to do that without pushing or pretending
 
-Next up: system critique.
+- [Stuck on Hold](posts/117-system-critique-stuck-on-hold.md) — system critique: how phone queues and call-back lines quietly shut out the people with the least phone credit, battery, and patience to spare, and what to do instead
+
+Next up: housing economics.
 
 ## License
 
