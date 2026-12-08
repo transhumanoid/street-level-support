@@ -188,8 +188,9 @@ Longer public drafts that expand one thread at a time:
 - [Hold the Hope for Them](posts/116-support-work-philosophy-hold-the-hope.md) — support work philosophy: why a support worker sometimes has to carry hope for a person who can't carry it themselves right now, and how to do that without pushing or pretending
 
 - [Stuck on Hold](posts/117-system-critique-stuck-on-hold.md) — system critique: how phone queues and call-back lines quietly shut out the people with the least phone credit, battery, and patience to spare, and what to do instead
+- [Let Couples Stay Together](posts/118-housing-economics-let-couples-stay-together.md) — housing economics: why shelters and housing offers that split up couples get turned down, and how making room for partners keeps more people inside
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
