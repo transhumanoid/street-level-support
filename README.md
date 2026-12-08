@@ -185,7 +185,9 @@ Longer public drafts that expand one thread at a time:
 - [Make It Easy to Leave](posts/114-ai-ethics-make-it-easy-to-leave.md) — AI ethics: why a mental health support tool should let people stop, take their data with them, or delete it, without pressure or tricks
 - [Know Where the Seacocks Are](posts/115-boat-living-know-where-the-seacocks-are.md) — boat living: why you should be able to find every way water can get into the boat in the dark, and why support services need the same kind of quick off-switch when something goes wrong
 
-Next up: support work philosophy.
+- [Hold the Hope for Them](posts/116-support-work-philosophy-hold-the-hope.md) — support work philosophy: why a support worker sometimes has to carry hope for a person who can't carry it themselves right now, and how to do that without pushing or pretending
+
+Next up: system critique.
 
 ## License
 
