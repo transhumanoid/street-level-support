@@ -201,8 +201,9 @@ Longer public drafts that expand one thread at a time:
 - [Close to the Bus Stop](posts/128-housing-economics-close-to-the-bus-stop.md) — housing economics: why cheap housing far from transport, services and people often falls apart, and how location is part of what makes a home last
 - [Don't Make It the Gatekeeper](posts/129-ai-ethics-dont-make-it-the-gatekeeper.md) — AI ethics: why AI tools in mental health should help people get through the door, not decide who is allowed in, and how to keep a person in charge of those calls
 - [Check the Bilge Every Morning](posts/130-boat-living-check-the-bilge-every-morning.md) — boat living: why a two-minute daily check of an old timber hull catches slow leaks early, and how the same habit spots people quietly slipping before it becomes a crisis
+- [Follow Up the Next Day](posts/131-support-work-philosophy-follow-up-the-next-day.md) — support work philosophy: why a short call or text the day after a good conversation is often what turns a plan into real change, and how to make follow-up part of the job
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
