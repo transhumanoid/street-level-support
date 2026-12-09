@@ -204,8 +204,9 @@ Longer public drafts that expand one thread at a time:
 - [Follow Up the Next Day](posts/131-support-work-philosophy-follow-up-the-next-day.md) — support work philosophy: why a short call or text the day after a good conversation is often what turns a plan into real change, and how to make follow-up part of the job
 - [Online Only](posts/132-system-critique-online-only.md) — system critique: why moving every service onto a website shuts out people with no phone, no data or no stable email, and how to keep a human way in
 - [A Key of Your Own](posts/133-housing-economics-a-key-of-your-own.md) — housing economics: why shared beds without locks often don't hold, and how a lockable door and a place of your own help people stay housed
+- [Have a Plan for When It Breaks](posts/134-ai-ethics-have-a-plan-for-when-it-breaks.md) — AI ethics: why every app or chatbot in a support service needs a simple backup, so people still get help when the technology goes down
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
