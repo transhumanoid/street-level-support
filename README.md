@@ -203,8 +203,9 @@ Longer public drafts that expand one thread at a time:
 - [Check the Bilge Every Morning](posts/130-boat-living-check-the-bilge-every-morning.md) — boat living: why a two-minute daily check of an old timber hull catches slow leaks early, and how the same habit spots people quietly slipping before it becomes a crisis
 - [Follow Up the Next Day](posts/131-support-work-philosophy-follow-up-the-next-day.md) — support work philosophy: why a short call or text the day after a good conversation is often what turns a plan into real change, and how to make follow-up part of the job
 - [Online Only](posts/132-system-critique-online-only.md) — system critique: why moving every service onto a website shuts out people with no phone, no data or no stable email, and how to keep a human way in
+- [A Key of Your Own](posts/133-housing-economics-a-key-of-your-own.md) — housing economics: why shared beds without locks often don't hold, and how a lockable door and a place of your own help people stay housed
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
