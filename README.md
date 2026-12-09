@@ -196,8 +196,9 @@ Longer public drafts that expand one thread at a time:
 - [Somewhere to Keep Your Things](posts/123-housing-economics-somewhere-to-keep-your-things.md) — housing economics: why losing your belongings keeps people stuck, and how safe storage is a cheap way to protect the move into a home
 - [Pay the People Who Teach It](posts/124-ai-ethics-pay-the-people-who-teach-it.md) — AI ethics: why people with lived experience should be paid and given real say when AI support tools are built, and how to do it well
 - [Keep a Lookout](posts/125-boat-living-keep-a-lookout.md) — boat living: why keeping a lookout on the water, and noticing early signs in support work, turns emergencies into small course changes
+- [Tell the Truth Gently](posts/126-support-work-philosophy-tell-the-truth-gently.md) — support work philosophy: being honest with people when the news is bad, and how to do it with care instead of vague reassurance
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
