@@ -195,8 +195,9 @@ Longer public drafts that expand one thread at a time:
 - [The Postcode Lottery](posts/122-system-critique-the-postcode-lottery.md) — system critique: why the help someone gets often depends on where they live rather than what they need, and what fairer services would look like
 - [Somewhere to Keep Your Things](posts/123-housing-economics-somewhere-to-keep-your-things.md) — housing economics: why losing your belongings keeps people stuck, and how safe storage is a cheap way to protect the move into a home
 - [Pay the People Who Teach It](posts/124-ai-ethics-pay-the-people-who-teach-it.md) — AI ethics: why people with lived experience should be paid and given real say when AI support tools are built, and how to do it well
+- [Keep a Lookout](posts/125-boat-living-keep-a-lookout.md) — boat living: why keeping a lookout on the water, and noticing early signs in support work, turns emergencies into small course changes
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
