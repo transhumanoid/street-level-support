@@ -200,8 +200,9 @@ Longer public drafts that expand one thread at a time:
 - [Closed for Christmas](posts/127-system-critique-closed-for-christmas.md) — system critique: why services shutting over the holidays leaves people alone in the hardest weeks, and simple ways to keep help running
 - [Close to the Bus Stop](posts/128-housing-economics-close-to-the-bus-stop.md) — housing economics: why cheap housing far from transport, services and people often falls apart, and how location is part of what makes a home last
 - [Don't Make It the Gatekeeper](posts/129-ai-ethics-dont-make-it-the-gatekeeper.md) — AI ethics: why AI tools in mental health should help people get through the door, not decide who is allowed in, and how to keep a person in charge of those calls
+- [Check the Bilge Every Morning](posts/130-boat-living-check-the-bilge-every-morning.md) — boat living: why a two-minute daily check of an old timber hull catches slow leaks early, and how the same habit spots people quietly slipping before it becomes a crisis
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
