@@ -199,8 +199,9 @@ Longer public drafts that expand one thread at a time:
 - [Tell the Truth Gently](posts/126-support-work-philosophy-tell-the-truth-gently.md) — support work philosophy: being honest with people when the news is bad, and how to do it with care instead of vague reassurance
 - [Closed for Christmas](posts/127-system-critique-closed-for-christmas.md) — system critique: why services shutting over the holidays leaves people alone in the hardest weeks, and simple ways to keep help running
 - [Close to the Bus Stop](posts/128-housing-economics-close-to-the-bus-stop.md) — housing economics: why cheap housing far from transport, services and people often falls apart, and how location is part of what makes a home last
+- [Don't Make It the Gatekeeper](posts/129-ai-ethics-dont-make-it-the-gatekeeper.md) — AI ethics: why AI tools in mental health should help people get through the door, not decide who is allowed in, and how to keep a person in charge of those calls
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
