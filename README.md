@@ -198,8 +198,9 @@ Longer public drafts that expand one thread at a time:
 - [Keep a Lookout](posts/125-boat-living-keep-a-lookout.md) — boat living: why keeping a lookout on the water, and noticing early signs in support work, turns emergencies into small course changes
 - [Tell the Truth Gently](posts/126-support-work-philosophy-tell-the-truth-gently.md) — support work philosophy: being honest with people when the news is bad, and how to do it with care instead of vague reassurance
 - [Closed for Christmas](posts/127-system-critique-closed-for-christmas.md) — system critique: why services shutting over the holidays leaves people alone in the hardest weeks, and simple ways to keep help running
+- [Close to the Bus Stop](posts/128-housing-economics-close-to-the-bus-stop.md) — housing economics: why cheap housing far from transport, services and people often falls apart, and how location is part of what makes a home last
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
