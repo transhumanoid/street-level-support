@@ -214,8 +214,9 @@ Longer public drafts that expand one thread at a time:
 - [Ask What They've Already Tried](posts/141-support-work-philosophy-ask-what-theyve-already-tried.md) — Support work philosophy: why good support starts from what someone has already done, not from scratch
 - [Come Back When You're Sober](posts/142-system-critique-come-back-when-youre-sober.md) — System critique: why splitting people into "mental health" and "drug and alcohol" problems leaves them with no door at all
 - [Let People Have Visitors](posts/143-housing-economics-let-people-have-visitors.md) — housing economics: why rules that ban or limit visitors leave people lonely in a new home, and how ordinary guest rights help them stay housed
+- [No Paywall in a Crisis](posts/144-ai-ethics-no-paywall-in-a-crisis.md) — aI ethics: why a support tool that asks for a subscription, a trial sign-up or a card number when someone is struggling fails the people who need it most
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
