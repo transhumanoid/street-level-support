@@ -205,8 +205,9 @@ Longer public drafts that expand one thread at a time:
 - [Online Only](posts/132-system-critique-online-only.md) — system critique: why moving every service onto a website shuts out people with no phone, no data or no stable email, and how to keep a human way in
 - [A Key of Your Own](posts/133-housing-economics-a-key-of-your-own.md) — housing economics: why shared beds without locks often don't hold, and how a lockable door and a place of your own help people stay housed
 - [Have a Plan for When It Breaks](posts/134-ai-ethics-have-a-plan-for-when-it-breaks.md) — AI ethics: why every app or chatbot in a support service needs a simple backup, so people still get help when the technology goes down
+- [Fuse Every Circuit](posts/135-boat-living-fuse-every-circuit.md) — boat living: why a boat needs a fuse on every circuit, and why support services need small, planned ways to catch a bad week before it becomes a crisis
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
