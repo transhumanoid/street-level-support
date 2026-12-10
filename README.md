@@ -206,8 +206,9 @@ Longer public drafts that expand one thread at a time:
 - [A Key of Your Own](posts/133-housing-economics-a-key-of-your-own.md) — housing economics: why shared beds without locks often don't hold, and how a lockable door and a place of your own help people stay housed
 - [Have a Plan for When It Breaks](posts/134-ai-ethics-have-a-plan-for-when-it-breaks.md) — AI ethics: why every app or chatbot in a support service needs a simple backup, so people still get help when the technology goes down
 - [Fuse Every Circuit](posts/135-boat-living-fuse-every-circuit.md) — boat living: why a boat needs a fuse on every circuit, and why support services need small, planned ways to catch a bad week before it becomes a crisis
+- [Ask Who's in Their Corner](posts/136-support-work-philosophy-ask-whos-in-their-corner.md) — support work philosophy: why good support builds up the friends, family and neighbours around someone, because they are still there after the service steps back
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
