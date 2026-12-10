@@ -215,8 +215,9 @@ Longer public drafts that expand one thread at a time:
 - [Come Back When You're Sober](posts/142-system-critique-come-back-when-youre-sober.md) — System critique: why splitting people into "mental health" and "drug and alcohol" problems leaves them with no door at all
 - [Let People Have Visitors](posts/143-housing-economics-let-people-have-visitors.md) — housing economics: why rules that ban or limit visitors leave people lonely in a new home, and how ordinary guest rights help them stay housed
 - [No Paywall in a Crisis](posts/144-ai-ethics-no-paywall-in-a-crisis.md) — aI ethics: why a support tool that asks for a subscription, a trial sign-up or a card number when someone is struggling fails the people who need it most
+- [Let the Boat Breathe](posts/145-boat-living-let-the-boat-breathe.md) — boat living: why a closed-up timber boat sweats, grows mould and rots from the inside, and how simple airflow protects the hull and the people aboard
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
