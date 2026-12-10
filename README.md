@@ -211,8 +211,9 @@ Longer public drafts that expand one thread at a time:
 - [Paperwork Before a Roof](posts/138-housing-economics-paperwork-before-a-roof.md) — housing economics: why demanding ID, bank statements and rental references before housing someone shuts out the people who most need a home, and how to house first and sort the papers after
 - [Offer a Human From the First Screen](posts/139-ai-ethics-offer-a-human-from-the-first-screen.md) — AI ethics: why a support tool should offer a real person from the very first screen, not hide one behind the chatbot until something goes wrong
 - [Don't Paint Over Wet Timber](posts/140-boat-living-dont-paint-over-wet-timber.md) — Boat living: why sanding and painting over damp timber traps the rot, and why services need the real repair before the fresh coat
+- [Ask What They've Already Tried](posts/141-support-work-philosophy-ask-what-theyve-already-tried.md) — Support work philosophy: why good support starts from what someone has already done, not from scratch
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
