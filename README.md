@@ -212,8 +212,9 @@ Longer public drafts that expand one thread at a time:
 - [Offer a Human From the First Screen](posts/139-ai-ethics-offer-a-human-from-the-first-screen.md) — AI ethics: why a support tool should offer a real person from the very first screen, not hide one behind the chatbot until something goes wrong
 - [Don't Paint Over Wet Timber](posts/140-boat-living-dont-paint-over-wet-timber.md) — Boat living: why sanding and painting over damp timber traps the rot, and why services need the real repair before the fresh coat
 - [Ask What They've Already Tried](posts/141-support-work-philosophy-ask-what-theyve-already-tried.md) — Support work philosophy: why good support starts from what someone has already done, not from scratch
+- [Come Back When You're Sober](posts/142-system-critique-come-back-when-youre-sober.md) — System critique: why splitting people into "mental health" and "drug and alcohol" problems leaves them with no door at all
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
