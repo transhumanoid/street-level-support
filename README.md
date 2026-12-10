@@ -209,8 +209,9 @@ Longer public drafts that expand one thread at a time:
 - [Ask Who's in Their Corner](posts/136-support-work-philosophy-ask-whos-in-their-corner.md) — support work philosophy: why good support builds up the friends, family and neighbours around someone, because they are still there after the service steps back
 - [Complaints That Go Nowhere](posts/137-system-critique-complaints-that-go-nowhere.md) — system critique: why a low number of complaints can mean the process is too hard or too risky to use, and how to make speaking up easy, safe and worth it
 - [Paperwork Before a Roof](posts/138-housing-economics-paperwork-before-a-roof.md) — housing economics: why demanding ID, bank statements and rental references before housing someone shuts out the people who most need a home, and how to house first and sort the papers after
+- [Offer a Human From the First Screen](posts/139-ai-ethics-offer-a-human-from-the-first-screen.md) — AI ethics: why a support tool should offer a real person from the very first screen, not hide one behind the chatbot until something goes wrong
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
