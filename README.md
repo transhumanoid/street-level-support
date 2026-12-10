@@ -207,8 +207,9 @@ Longer public drafts that expand one thread at a time:
 - [Have a Plan for When It Breaks](posts/134-ai-ethics-have-a-plan-for-when-it-breaks.md) — AI ethics: why every app or chatbot in a support service needs a simple backup, so people still get help when the technology goes down
 - [Fuse Every Circuit](posts/135-boat-living-fuse-every-circuit.md) — boat living: why a boat needs a fuse on every circuit, and why support services need small, planned ways to catch a bad week before it becomes a crisis
 - [Ask Who's in Their Corner](posts/136-support-work-philosophy-ask-whos-in-their-corner.md) — support work philosophy: why good support builds up the friends, family and neighbours around someone, because they are still there after the service steps back
+- [Complaints That Go Nowhere](posts/137-system-critique-complaints-that-go-nowhere.md) — system critique: why a low number of complaints can mean the process is too hard or too risky to use, and how to make speaking up easy, safe and worth it
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
