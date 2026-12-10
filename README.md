@@ -213,8 +213,9 @@ Longer public drafts that expand one thread at a time:
 - [Don't Paint Over Wet Timber](posts/140-boat-living-dont-paint-over-wet-timber.md) — Boat living: why sanding and painting over damp timber traps the rot, and why services need the real repair before the fresh coat
 - [Ask What They've Already Tried](posts/141-support-work-philosophy-ask-what-theyve-already-tried.md) — Support work philosophy: why good support starts from what someone has already done, not from scratch
 - [Come Back When You're Sober](posts/142-system-critique-come-back-when-youre-sober.md) — System critique: why splitting people into "mental health" and "drug and alcohol" problems leaves them with no door at all
+- [Let People Have Visitors](posts/143-housing-economics-let-people-have-visitors.md) — housing economics: why rules that ban or limit visitors leave people lonely in a new home, and how ordinary guest rights help them stay housed
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
