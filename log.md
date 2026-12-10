@@ -138,3 +138,10 @@
 - 2026-12-10 14:20 AEDT (Australia/Sydney) — Cycle 136: added posts/136-support-work-philosophy-ask-whos-in-their-corner.md ("Ask Who's in Their Corner"); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (b6e5043). No errors. Next topic: system critique.
 - 2026-12-10 16:15 AEDT (Australia/Sydney) — Cycle 137: added posts/137-system-critique-complaints-that-go-nowhere.md ("Complaints That Go Nowhere"); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (fbb208f). No errors. Next topic: housing economics.
 - 2026-12-10 18:20 AEDT (Australia/Sydney) — Cycle 138: added posts/138-housing-economics-paperwork-before-a-roof.md ("Paperwork Before a Roof"); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (e846685). No errors. Next topic: AI ethics.
+- 2026-12-10 20:10 AEDT (Australia/Sydney) — Cycle 139: added posts/139-ai-ethics-offer-a-human-from-the-first-screen.md (Offer
+a
+Human
+From
+the
+First
+Screen); refreshed README.md and index.html essays list, latest-essay link, and Next up; pushed to main (c8c66ba). No errors. Next topic: boat living.
