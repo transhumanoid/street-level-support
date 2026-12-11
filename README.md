@@ -224,8 +224,9 @@ Longer public drafts that expand one thread at a time:
 - [Say Sorry When You Get It Wrong](posts/151-support-work-philosophy-say-sorry-when-you-get-it-wrong.md) — support work philosophy: why a worker who owns a missed call or a broken promise keeps more trust than one who explains it away, and how to make a plain apology part of the job
 - [Banned for One Bad Day](posts/152-system-critique-banned-for-one-bad-day.md) — system critique: why banning someone after one bad day pushes distress onto the street and into emergency departments, and how short, clear bans with a way back keep people connected to help
 - [When the Income Drops](posts/153-housing-economics-when-the-income-drops.md) — housing economics: why rent should move with income so a lost job or cut hours doesn't turn into a lost home, and how a quick rent review keeps people housed
+- [No Sign-Up to Get Help](posts/154-ai-ethics-no-sign-up-to-get-help.md) — AI ethics: why a support tool should let people get help before asking for an email, a phone number or an account
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
