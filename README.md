@@ -220,8 +220,9 @@ Longer public drafts that expand one thread at a time:
 - [Sent Home With a Pamphlet](posts/147-system-critique-sent-home-with-a-pamphlet.md) — system critique: why handing someone a leaflet and a phone number after they finally ask for help is not the same as helping, and what a warm handover looks like instead
 - [Keep the Lights On](posts/148-housing-economics-keep-the-lights-on.md) — housing economics: why falling behind on power, gas or water bills can quietly lead to losing a home, and how early help with bills protects the tenancy
 - [Point People Back to Their People](posts/149-ai-ethics-point-people-back-to-their-people.md) — AI ethics: why a support tool should nudge people toward friends, family, peers and local groups instead of becoming the only voice they talk to
+- [Stow for Sea Before You Leave](posts/150-boat-living-stow-for-sea-before-you-leave.md) — boat living: why everything aboard gets tied down while the boat is still calm at the dock, and why support plans work best when they are set up before the rough patch, not during it
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
