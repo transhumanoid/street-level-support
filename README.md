@@ -227,8 +227,9 @@ Longer public drafts that expand one thread at a time:
 - [No Sign-Up to Get Help](posts/154-ai-ethics-no-sign-up-to-get-help.md) — AI ethics: why a support tool should let people get help before asking for an email, a phone number or an account
 - [Keep a Grab Bag Ready](posts/155-boat-living-keep-a-grab-bag-ready.md) — boat living: why an old boat should have one packed bag by the companionway, and what that habit teaches about being ready for a bad day
 - [Talk to Them, Not About Them](posts/156-support-work-philosophy-talk-to-them-not-about-them.md) — support work philosophy: why workers should speak to the person in the room instead of over their head, and how to make that the habit in meetings, hand-overs and phone calls
+- [No ID, No Help](posts/157-system-critique-no-id-no-help.md) — system critique: why asking for photo ID and paperwork before any support locks out the people who most need it, and simple ways services can help first and sort the papers after
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
