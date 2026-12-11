@@ -219,8 +219,9 @@ Longer public drafts that expand one thread at a time:
 - [Don't Make Them Prove It](posts/146-support-work-philosophy-dont-make-them-prove-it.md) — support work philosophy: why starting from belief, instead of asking people to prove how bad things are, builds trust faster and wastes less of everyone's time
 - [Sent Home With a Pamphlet](posts/147-system-critique-sent-home-with-a-pamphlet.md) — system critique: why handing someone a leaflet and a phone number after they finally ask for help is not the same as helping, and what a warm handover looks like instead
 - [Keep the Lights On](posts/148-housing-economics-keep-the-lights-on.md) — housing economics: why falling behind on power, gas or water bills can quietly lead to losing a home, and how early help with bills protects the tenancy
+- [Point People Back to Their People](posts/149-ai-ethics-point-people-back-to-their-people.md) — AI ethics: why a support tool should nudge people toward friends, family, peers and local groups instead of becoming the only voice they talk to
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
