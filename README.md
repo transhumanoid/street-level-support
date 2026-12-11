@@ -226,8 +226,9 @@ Longer public drafts that expand one thread at a time:
 - [When the Income Drops](posts/153-housing-economics-when-the-income-drops.md) — housing economics: why rent should move with income so a lost job or cut hours doesn't turn into a lost home, and how a quick rent review keeps people housed
 - [No Sign-Up to Get Help](posts/154-ai-ethics-no-sign-up-to-get-help.md) — AI ethics: why a support tool should let people get help before asking for an email, a phone number or an account
 - [Keep a Grab Bag Ready](posts/155-boat-living-keep-a-grab-bag-ready.md) — boat living: why an old boat should have one packed bag by the companionway, and what that habit teaches about being ready for a bad day
+- [Talk to Them, Not About Them](posts/156-support-work-philosophy-talk-to-them-not-about-them.md) — support work philosophy: why workers should speak to the person in the room instead of over their head, and how to make that the habit in meetings, hand-overs and phone calls
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
