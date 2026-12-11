@@ -217,8 +217,9 @@ Longer public drafts that expand one thread at a time:
 - [No Paywall in a Crisis](posts/144-ai-ethics-no-paywall-in-a-crisis.md) — aI ethics: why a support tool that asks for a subscription, a trial sign-up or a card number when someone is struggling fails the people who need it most
 - [Let the Boat Breathe](posts/145-boat-living-let-the-boat-breathe.md) — boat living: why a closed-up timber boat sweats, grows mould and rots from the inside, and how simple airflow protects the hull and the people aboard
 - [Don't Make Them Prove It](posts/146-support-work-philosophy-dont-make-them-prove-it.md) — support work philosophy: why starting from belief, instead of asking people to prove how bad things are, builds trust faster and wastes less of everyone's time
+- [Sent Home With a Pamphlet](posts/147-system-critique-sent-home-with-a-pamphlet.md) — system critique: why handing someone a leaflet and a phone number after they finally ask for help is not the same as helping, and what a warm handover looks like instead
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
