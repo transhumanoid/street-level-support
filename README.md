@@ -228,8 +228,9 @@ Longer public drafts that expand one thread at a time:
 - [Keep a Grab Bag Ready](posts/155-boat-living-keep-a-grab-bag-ready.md) — boat living: why an old boat should have one packed bag by the companionway, and what that habit teaches about being ready for a bad day
 - [Talk to Them, Not About Them](posts/156-support-work-philosophy-talk-to-them-not-about-them.md) — support work philosophy: why workers should speak to the person in the room instead of over their head, and how to make that the habit in meetings, hand-overs and phone calls
 - [No ID, No Help](posts/157-system-critique-no-id-no-help.md) — system critique: why asking for photo ID and paperwork before any support locks out the people who most need it, and simple ways services can help first and sort the papers after
+- [One Eviction Shouldn't Be Forever](posts/158-housing-economics-one-eviction-shouldnt-be-forever.md) — housing economics: why a past eviction or bad rental record can shut people out of housing for years, what that costs everyone, and how services and landlords can give a fair second go
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
