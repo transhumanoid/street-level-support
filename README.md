@@ -218,8 +218,9 @@ Longer public drafts that expand one thread at a time:
 - [Let the Boat Breathe](posts/145-boat-living-let-the-boat-breathe.md) — boat living: why a closed-up timber boat sweats, grows mould and rots from the inside, and how simple airflow protects the hull and the people aboard
 - [Don't Make Them Prove It](posts/146-support-work-philosophy-dont-make-them-prove-it.md) — support work philosophy: why starting from belief, instead of asking people to prove how bad things are, builds trust faster and wastes less of everyone's time
 - [Sent Home With a Pamphlet](posts/147-system-critique-sent-home-with-a-pamphlet.md) — system critique: why handing someone a leaflet and a phone number after they finally ask for help is not the same as helping, and what a warm handover looks like instead
+- [Keep the Lights On](posts/148-housing-economics-keep-the-lights-on.md) — housing economics: why falling behind on power, gas or water bills can quietly lead to losing a home, and how early help with bills protects the tenancy
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
