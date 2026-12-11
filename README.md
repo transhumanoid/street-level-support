@@ -225,8 +225,9 @@ Longer public drafts that expand one thread at a time:
 - [Banned for One Bad Day](posts/152-system-critique-banned-for-one-bad-day.md) — system critique: why banning someone after one bad day pushes distress onto the street and into emergency departments, and how short, clear bans with a way back keep people connected to help
 - [When the Income Drops](posts/153-housing-economics-when-the-income-drops.md) — housing economics: why rent should move with income so a lost job or cut hours doesn't turn into a lost home, and how a quick rent review keeps people housed
 - [No Sign-Up to Get Help](posts/154-ai-ethics-no-sign-up-to-get-help.md) — AI ethics: why a support tool should let people get help before asking for an email, a phone number or an account
+- [Keep a Grab Bag Ready](posts/155-boat-living-keep-a-grab-bag-ready.md) — boat living: why an old boat should have one packed bag by the companionway, and what that habit teaches about being ready for a bad day
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
