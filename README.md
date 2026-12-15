@@ -234,8 +234,9 @@ Longer public drafts that expand one thread at a time:
 - [Leave the Clipboard in the Car](posts/161-support-work-philosophy-leave-the-clipboard-in-the-car.md) — support work philosophy: why the first meeting should be a conversation, not an intake form, and how to gather what services need without making someone feel processed
 - [Fines You Can't Pay](posts/162-system-critique-fines-you-cant-pay.md) — system critique: why fining people who have no money pushes them further from help, and what to do instead
 - [Smaller Homes, Sooner](posts/163-housing-economics-smaller-homes-sooner.md) — housing economics: why many people waiting for a home need a small one-bedroom place, and why building and freeing up small homes gets people housed faster
+- [Let People Take It With Them](posts/164-ai-ethics-let-people-take-it-with-them.md) — AI ethics: why a support tool should give people a plain, private copy of what was worked out, so the help goes home with them and not just into a system
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
