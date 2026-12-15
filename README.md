@@ -232,8 +232,9 @@ Longer public drafts that expand one thread at a time:
 - [No Secret Risk Scores](posts/159-ai-ethics-no-secret-risk-scores.md) — AI ethics: why AI tools in support services should never quietly rate people as risky behind their backs, and what open, fair use of any score looks like
 - [Coil the Lines](posts/160-boat-living-coil-the-lines.md) — boat living: why every rope on a boat gets coiled and hung ready after use, and why the boring tidy-up jobs in support services are what let people act fast on a bad day
 - [Leave the Clipboard in the Car](posts/161-support-work-philosophy-leave-the-clipboard-in-the-car.md) — support work philosophy: why the first meeting should be a conversation, not an intake form, and how to gather what services need without making someone feel processed
+- [Fines You Can't Pay](posts/162-system-critique-fines-you-cant-pay.md) — system critique: why fining people who have no money pushes them further from help, and what to do instead
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
