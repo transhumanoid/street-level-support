@@ -237,8 +237,9 @@ Longer public drafts that expand one thread at a time:
 - [Let People Take It With Them](posts/164-ai-ethics-let-people-take-it-with-them.md) — AI ethics: why a support tool should give people a plain, private copy of what was worked out, so the help goes home with them and not just into a system
 - [Watch for Chafe](posts/165-boat-living-watch-for-chafe.md) — boat living: how slow rubbing wears through a good rope, what it teaches about the quiet wear on an old timber boat and on people, and how small checks catch it early
 - [Notice Who's Missing](posts/166-support-work-philosophy-notice-whos-missing.md) — support work philosophy: why the person who stops turning up often needs the most attention, and simple ways to check on them without chasing or judging
+- [Punished for Doing Better](posts/167-system-critique-punished-for-doing-better.md) — system critique: how support that drops away the moment someone picks up a few shifts or feels a bit better can make getting well feel too risky, and how to taper help instead of cutting it off
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
