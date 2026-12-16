@@ -239,8 +239,9 @@ Longer public drafts that expand one thread at a time:
 - [Notice Who's Missing](posts/166-support-work-philosophy-notice-whos-missing.md) — support work philosophy: why the person who stops turning up often needs the most attention, and simple ways to check on them without chasing or judging
 - [Punished for Doing Better](posts/167-system-critique-punished-for-doing-better.md) — system critique: how support that drops away the moment someone picks up a few shifts or feels a bit better can make getting well feel too risky, and how to taper help instead of cutting it off
 - [Rent That Fits the Income](posts/168-housing-economics-rent-that-fits-the-income.md) — housing economics: why a home only works if the rent leaves enough to live on, and how tying rent to income keeps people housed instead of sliding back into crisis
+- [Ask Only What You Need](posts/169-ai-ethics-ask-only-what-you-need.md) — AI ethics: why a support tool should start with the person's need and ask only the questions that help right now
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
