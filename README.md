@@ -241,8 +241,9 @@ Longer public drafts that expand one thread at a time:
 - [Rent That Fits the Income](posts/168-housing-economics-rent-that-fits-the-income.md) — housing economics: why a home only works if the rent leaves enough to live on, and how tying rent to income keeps people housed instead of sliding back into crisis
 - [Ask Only What You Need](posts/169-ai-ethics-ask-only-what-you-need.md) — AI ethics: why a support tool should start with the person's need and ask only the questions that help right now
 - [Keep the Decks Clear](posts/170-boat-living-keep-the-decks-clear.md) — boat living: why a clear deck is safer than a handy one, and why the best help often takes something away
+- [Check Your Own Assumptions](posts/171-support-work-philosophy-check-your-own-assumptions.md) — support work philosophy: why the story you tell yourself about someone in the first minute is often wrong, and how to test it
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
