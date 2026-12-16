@@ -244,8 +244,9 @@ Longer public drafts that expand one thread at a time:
 - [Check Your Own Assumptions](posts/171-support-work-philosophy-check-your-own-assumptions.md) — support work philosophy: why the story you tell yourself about someone in the first minute is often wrong, and how to test it
 - [Calling Back From a Private Number](posts/172-system-critique-calling-back-from-a-private-number.md) — system critique: why services that rely on one phone call lose the people who need them most, and what to do instead
 - [A Warm, Dry Home](posts/173-housing-economics-a-warm-dry-home.md) — housing economics: why a cold, damp home sends its costs to hospitals and doctors, and what to fix first
+- [Let People Choose the Reminders](posts/174-ai-ethics-let-people-choose-the-reminders.md) — AI ethics: why support tools should keep reminders gentle, optional, and easy to stop
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
