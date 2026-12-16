@@ -247,8 +247,9 @@ Longer public drafts that expand one thread at a time:
 - [Let People Choose the Reminders](posts/174-ai-ethics-let-people-choose-the-reminders.md) — AI ethics: why support tools should keep reminders gentle, optional, and easy to stop
 - [Ease Off in the Gusts](posts/175-boat-living-ease-off-in-the-gusts.md) — Boat living: why easing the pressure in a hard moment keeps you upright, at sea and in support work
 - [Share the Silence](posts/176-support-work-philosophy-share-the-silence.md) — Support work philosophy: why you don't need to fill every pause, and what quiet company can do
+- [Letters to an Old Address](posts/177-system-critique-letters-to-an-old-address.md) — System critique: why help that arrives by post misses people who move often, and what services can do instead
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
