@@ -238,8 +238,9 @@ Longer public drafts that expand one thread at a time:
 - [Watch for Chafe](posts/165-boat-living-watch-for-chafe.md) — boat living: how slow rubbing wears through a good rope, what it teaches about the quiet wear on an old timber boat and on people, and how small checks catch it early
 - [Notice Who's Missing](posts/166-support-work-philosophy-notice-whos-missing.md) — support work philosophy: why the person who stops turning up often needs the most attention, and simple ways to check on them without chasing or judging
 - [Punished for Doing Better](posts/167-system-critique-punished-for-doing-better.md) — system critique: how support that drops away the moment someone picks up a few shifts or feels a bit better can make getting well feel too risky, and how to taper help instead of cutting it off
+- [Rent That Fits the Income](posts/168-housing-economics-rent-that-fits-the-income.md) — housing economics: why a home only works if the rent leaves enough to live on, and how tying rent to income keeps people housed instead of sliding back into crisis
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
