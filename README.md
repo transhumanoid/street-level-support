@@ -245,8 +245,9 @@ Longer public drafts that expand one thread at a time:
 - [Calling Back From a Private Number](posts/172-system-critique-calling-back-from-a-private-number.md) — system critique: why services that rely on one phone call lose the people who need them most, and what to do instead
 - [A Warm, Dry Home](posts/173-housing-economics-a-warm-dry-home.md) — housing economics: why a cold, damp home sends its costs to hospitals and doctors, and what to fix first
 - [Let People Choose the Reminders](posts/174-ai-ethics-let-people-choose-the-reminders.md) — AI ethics: why support tools should keep reminders gentle, optional, and easy to stop
+- [Ease Off in the Gusts](posts/175-boat-living-ease-off-in-the-gusts.md) — Boat living: why easing the pressure in a hard moment keeps you upright, at sea and in support work
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
