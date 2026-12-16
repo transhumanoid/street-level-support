@@ -236,8 +236,9 @@ Longer public drafts that expand one thread at a time:
 - [Smaller Homes, Sooner](posts/163-housing-economics-smaller-homes-sooner.md) — housing economics: why many people waiting for a home need a small one-bedroom place, and why building and freeing up small homes gets people housed faster
 - [Let People Take It With Them](posts/164-ai-ethics-let-people-take-it-with-them.md) — AI ethics: why a support tool should give people a plain, private copy of what was worked out, so the help goes home with them and not just into a system
 - [Watch for Chafe](posts/165-boat-living-watch-for-chafe.md) — boat living: how slow rubbing wears through a good rope, what it teaches about the quiet wear on an old timber boat and on people, and how small checks catch it early
+- [Notice Who's Missing](posts/166-support-work-philosophy-notice-whos-missing.md) — support work philosophy: why the person who stops turning up often needs the most attention, and simple ways to check on them without chasing or judging
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
