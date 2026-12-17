@@ -248,8 +248,9 @@ Longer public drafts that expand one thread at a time:
 - [Ease Off in the Gusts](posts/175-boat-living-ease-off-in-the-gusts.md) — Boat living: why easing the pressure in a hard moment keeps you upright, at sea and in support work
 - [Share the Silence](posts/176-support-work-philosophy-share-the-silence.md) — Support work philosophy: why you don't need to fill every pause, and what quiet company can do
 - [Letters to an Old Address](posts/177-system-critique-letters-to-an-old-address.md) — System critique: why help that arrives by post misses people who move often, and what services can do instead
+- [Somewhere to Recover](posts/178-housing-economics-somewhere-to-recover.md) — Housing economics: why sending people from a hospital bed back to the street costs more than a safe place to heal
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
