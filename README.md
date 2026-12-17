@@ -256,8 +256,9 @@ Longer public drafts that expand one thread at a time:
 - [Pay the Bond, Not the Motel](posts/183-housing-economics-pay-the-bond-not-the-motel.md) — Housing economics: why paying night after night for emergency motel rooms costs more than helping someone with the bond and first rent on a real home
 - [Tell People Before You Call Anyone](posts/184-ai-ethics-tell-people-before-you-call-anyone.md) — AI ethics: why a support tool should be open about when it might alert someone else, and keep the person in the loop when it does
 - [Leave a Float Plan](posts/185-boat-living-leave-a-float-plan.md) — boat living: why telling someone where you're going and when you'll be back is the cheapest safety gear on a boat, and in a life
+- [Use Plain Words](posts/186-support-work-philosophy-use-plain-words.md) — support work philosophy: why the words a worker uses can open a door or quietly shut it, and how to say things so people can act on them
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
