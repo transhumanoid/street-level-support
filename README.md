@@ -257,8 +257,9 @@ Longer public drafts that expand one thread at a time:
 - [Tell People Before You Call Anyone](posts/184-ai-ethics-tell-people-before-you-call-anyone.md) — AI ethics: why a support tool should be open about when it might alert someone else, and keep the person in the loop when it does
 - [Leave a Float Plan](posts/185-boat-living-leave-a-float-plan.md) — boat living: why telling someone where you're going and when you'll be back is the cheapest safety gear on a boat, and in a life
 - [Use Plain Words](posts/186-support-work-philosophy-use-plain-words.md) — support work philosophy: why the words a worker uses can open a door or quietly shut it, and how to say things so people can act on them
+- [Twelve Sessions and Out](posts/187-system-critique-twelve-sessions-and-out.md) — system critique: why capping help at a fixed number of sessions wastes the trust that was built, and how to end support without a cliff edge
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
