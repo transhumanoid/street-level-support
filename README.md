@@ -259,8 +259,9 @@ Longer public drafts that expand one thread at a time:
 - [Use Plain Words](posts/186-support-work-philosophy-use-plain-words.md) — support work philosophy: why the words a worker uses can open a door or quietly shut it, and how to say things so people can act on them
 - [Twelve Sessions and Out](posts/187-system-critique-twelve-sessions-and-out.md) — system critique: why capping help at a fixed number of sessions wastes the trust that was built, and how to end support without a cliff edge
 - [A Lease, Not a Placement](posts/188-housing-economics-a-lease-not-a-placement.md) — housing economics: why people housed through a program do better with an ordinary lease and ordinary rights, and what that looks like in practice
+- [Don't Turn Care Into a Streak](posts/189-ai-ethics-dont-turn-care-into-a-streak.md) — AI ethics: why daily streaks, points, and badges don't belong in mental health tools, and how to welcome people back without guilt
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
