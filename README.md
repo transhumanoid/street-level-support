@@ -253,8 +253,9 @@ Longer public drafts that expand one thread at a time:
 - [Let the Planks Take Up](posts/180-boat-living-let-the-planks-take-up.md) — Boat living: why an old timber boat leaks for a few days after going back in the water, and what that teaches about giving people time after a hard stretch
 - [Offer Before You Ask](posts/181-support-work-philosophy-offer-before-you-ask.md) — Support work philosophy: why handing someone a drink, a sock or a phone charge before asking any questions builds the trust that real help depends on
 - [Prove It Again Every Year](posts/182-system-critique-prove-it-again-every-year.md) — System critique: why making people with long-term conditions re-prove their need over and over wastes money and wears down the very people it is meant to help
+- [Pay the Bond, Not the Motel](posts/183-housing-economics-pay-the-bond-not-the-motel.md) — Housing economics: why paying night after night for emergency motel rooms costs more than helping someone with the bond and first rent on a real home
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
