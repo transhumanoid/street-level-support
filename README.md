@@ -258,8 +258,9 @@ Longer public drafts that expand one thread at a time:
 - [Leave a Float Plan](posts/185-boat-living-leave-a-float-plan.md) — boat living: why telling someone where you're going and when you'll be back is the cheapest safety gear on a boat, and in a life
 - [Use Plain Words](posts/186-support-work-philosophy-use-plain-words.md) — support work philosophy: why the words a worker uses can open a door or quietly shut it, and how to say things so people can act on them
 - [Twelve Sessions and Out](posts/187-system-critique-twelve-sessions-and-out.md) — system critique: why capping help at a fixed number of sessions wastes the trust that was built, and how to end support without a cliff edge
+- [A Lease, Not a Placement](posts/188-housing-economics-a-lease-not-a-placement.md) — housing economics: why people housed through a program do better with an ordinary lease and ordinary rights, and what that looks like in practice
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
