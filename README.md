@@ -255,8 +255,9 @@ Longer public drafts that expand one thread at a time:
 - [Prove It Again Every Year](posts/182-system-critique-prove-it-again-every-year.md) — System critique: why making people with long-term conditions re-prove their need over and over wastes money and wears down the very people it is meant to help
 - [Pay the Bond, Not the Motel](posts/183-housing-economics-pay-the-bond-not-the-motel.md) — Housing economics: why paying night after night for emergency motel rooms costs more than helping someone with the bond and first rent on a real home
 - [Tell People Before You Call Anyone](posts/184-ai-ethics-tell-people-before-you-call-anyone.md) — AI ethics: why a support tool should be open about when it might alert someone else, and keep the person in the loop when it does
+- [Leave a Float Plan](posts/185-boat-living-leave-a-float-plan.md) — boat living: why telling someone where you're going and when you'll be back is the cheapest safety gear on a boat, and in a life
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
