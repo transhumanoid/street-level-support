@@ -250,8 +250,9 @@ Longer public drafts that expand one thread at a time:
 - [Letters to an Old Address](posts/177-system-critique-letters-to-an-old-address.md) — System critique: why help that arrives by post misses people who move often, and what services can do instead
 - [Somewhere to Recover](posts/178-housing-economics-somewhere-to-recover.md) — Housing economics: why sending people from a hospital bed back to the street costs more than a safe place to heal
 - [Don't Make People Tell It Twice](posts/179-ai-ethics-dont-make-people-tell-it-twice.md) — AI ethics: why a support tool should never make someone retell a painful story at every step, and how to carry it forward only with their say-so
+- [Let the Planks Take Up](posts/180-boat-living-let-the-planks-take-up.md) — Boat living: why an old timber boat leaks for a few days after going back in the water, and what that teaches about giving people time after a hard stretch
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
