@@ -261,8 +261,9 @@ Longer public drafts that expand one thread at a time:
 - [A Lease, Not a Placement](posts/188-housing-economics-a-lease-not-a-placement.md) — housing economics: why people housed through a program do better with an ordinary lease and ordinary rights, and what that looks like in practice
 - [Don't Turn Care Into a Streak](posts/189-ai-ethics-dont-turn-care-into-a-streak.md) — AI ethics: why daily streaks, points, and badges don't belong in mental health tools, and how to welcome people back without guilt
 - [One Hand for the Ship](posts/190-boat-living-one-hand-for-the-ship.md) — boat living: why the old rule of keeping one hand for the ship and one for yourself keeps sailors on deck and support workers standing
+- [Don't Take Credit for Their Work](posts/191-support-work-philosophy-dont-take-credit-for-their-work.md) — support work philosophy: why the person who did the walking owns the progress, and how handing the credit back builds lasting steadiness
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
