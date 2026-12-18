@@ -266,8 +266,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Stop Paying to Move People Twice](posts/193-housing-economics-stop-paying-to-move-people-twice.md) — housing economics: why stepping-stone housing costs more and unsettles people right when they start to steady themselves, and why permanent keys first work better
 - [Work Without Signal](posts/194-ai-ethics-work-without-signal.md) — AI ethics: why mental health tools should still open safety plans, notes, and local numbers when a phone has no data or signal
+- [Rinse Off the Salt](posts/195-boat-living-rinse-off-the-salt.md) — boat living: why rinsing salt off fittings each day keeps an old timber boat running, and what that teaches about small daily upkeep before people burn out
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
