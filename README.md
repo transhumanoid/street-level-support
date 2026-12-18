@@ -264,7 +264,9 @@ Longer public drafts that expand one thread at a time:
 - [Don't Take Credit for Their Work](posts/191-support-work-philosophy-dont-take-credit-for-their-work.md) — support work philosophy: why the person who did the walking owns the progress, and how handing the credit back builds lasting steadiness
 - [Referred Into a Black Hole](posts/192-system-critique-referred-into-a-black-hole.md) — system critique: why a referral is not help until someone actually picks it up, and how closing the loop keeps people from falling through the cracks
 
-Next up: housing economics.
+- [Stop Paying to Move People Twice](posts/193-housing-economics-stop-paying-to-move-people-twice.md) — housing economics: why stepping-stone housing costs more and unsettles people right when they start to steady themselves, and why permanent keys first work better
+
+Next up: AI ethics.
 
 ## License
 
