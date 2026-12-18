@@ -268,8 +268,9 @@ Longer public drafts that expand one thread at a time:
 - [Work Without Signal](posts/194-ai-ethics-work-without-signal.md) — AI ethics: why mental health tools should still open safety plans, notes, and local numbers when a phone has no data or signal
 - [Rinse Off the Salt](posts/195-boat-living-rinse-off-the-salt.md) — boat living: why rinsing salt off fittings each day keeps an old timber boat running, and what that teaches about small daily upkeep before people burn out
 - [Knock Before You Enter](posts/196-support-work-philosophy-knock-before-you-enter.md) — support work philosophy: why waiting at the doorway or the edge of a camp shows someone their space is still theirs, and how that small pause builds trust
+- [Notes Written About You, Never With You](posts/197-system-critique-notes-written-about-you-never-with-you.md) — system critique: why writing case notes behind closed doors lets cold labels follow people for years, and what changes when notes are written in plain words alongside the person
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
