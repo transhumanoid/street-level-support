@@ -270,7 +270,9 @@ Longer public drafts that expand one thread at a time:
 - [Knock Before You Enter](posts/196-support-work-philosophy-knock-before-you-enter.md) — support work philosophy: why waiting at the doorway or the edge of a camp shows someone their space is still theirs, and how that small pause builds trust
 - [Notes Written About You, Never With You](posts/197-system-critique-notes-written-about-you-never-with-you.md) — system critique: why writing case notes behind closed doors lets cold labels follow people for years, and what changes when notes are written in plain words alongside the person
 
-Next up: housing economics.
+- [Don't Leave Homes Sitting Empty](posts/198-housing-economics-dont-leave-homes-sitting-empty.md) — housing economics: why leaving social and community flats sitting vacant for months while people wait in motels is a false economy, and how faster turnarounds get keys into hands
+
+Next up: AI ethics.
 
 ## License
 
