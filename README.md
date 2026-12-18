@@ -262,8 +262,9 @@ Longer public drafts that expand one thread at a time:
 - [Don't Turn Care Into a Streak](posts/189-ai-ethics-dont-turn-care-into-a-streak.md) — AI ethics: why daily streaks, points, and badges don't belong in mental health tools, and how to welcome people back without guilt
 - [One Hand for the Ship](posts/190-boat-living-one-hand-for-the-ship.md) — boat living: why the old rule of keeping one hand for the ship and one for yourself keeps sailors on deck and support workers standing
 - [Don't Take Credit for Their Work](posts/191-support-work-philosophy-dont-take-credit-for-their-work.md) — support work philosophy: why the person who did the walking owns the progress, and how handing the credit back builds lasting steadiness
+- [Referred Into a Black Hole](posts/192-system-critique-referred-into-a-black-hole.md) — system critique: why a referral is not help until someone actually picks it up, and how closing the loop keeps people from falling through the cracks
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
