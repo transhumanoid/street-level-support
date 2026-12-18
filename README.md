@@ -272,7 +272,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Leave Homes Sitting Empty](posts/198-housing-economics-dont-leave-homes-sitting-empty.md) — housing economics: why leaving social and community flats sitting vacant for months while people wait in motels is a false economy, and how faster turnarounds get keys into hands
 
-Next up: AI ethics.
+- [Keep the Screen Private](posts/199-ai-ethics-keep-the-screen-private.md) — AI ethics: why mental health tools should protect people who share phones, rooms, or crowded spaces, using discreet alerts, quick-hide screens, and no sensitive previews on the lock screen
+
+Next up: boat living.
 
 ## License
 
