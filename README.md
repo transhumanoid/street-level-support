@@ -265,8 +265,9 @@ Longer public drafts that expand one thread at a time:
 - [Referred Into a Black Hole](posts/192-system-critique-referred-into-a-black-hole.md) — system critique: why a referral is not help until someone actually picks it up, and how closing the loop keeps people from falling through the cracks
 
 - [Stop Paying to Move People Twice](posts/193-housing-economics-stop-paying-to-move-people-twice.md) — housing economics: why stepping-stone housing costs more and unsettles people right when they start to steady themselves, and why permanent keys first work better
+- [Work Without Signal](posts/194-ai-ethics-work-without-signal.md) — AI ethics: why mental health tools should still open safety plans, notes, and local numbers when a phone has no data or signal
 
-Next up: AI ethics.
+Next up: boat living.
 
 ## License
 
