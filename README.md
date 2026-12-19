@@ -278,7 +278,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Respect Their Time Too](posts/201-support-work-philosophy-respect-their-time-too.md) — support work philosophy: why treating a person's schedule with the same care you expect for your own builds trust on the street and in clinics
 
-Next up: system critique.
+- [Waiting Rooms Built Like Checkpoints](posts/202-system-critique-waiting-rooms-built-like-checkpoints.md) — system critique: why thick glass, bolted chairs, and buzzers put frightened people on edge before anyone says hello, and how calmer front rooms prevent blow-ups
+
+Next up: housing economics.
 
 ## License
 
