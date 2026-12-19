@@ -276,7 +276,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Keep a Dry Place to Sleep](posts/200-boat-living-keep-a-dry-place-to-sleep.md) — boat living: why protecting one dry bunk on an old timber boat keeps a crew steady, and why a safe place to rest is the base everything else stands on
 
-Next up: support work philosophy.
+- [Respect Their Time Too](posts/201-support-work-philosophy-respect-their-time-too.md) — support work philosophy: why treating a person's schedule with the same care you expect for your own builds trust on the street and in clinics
+
+Next up: system critique.
 
 ## License
 
