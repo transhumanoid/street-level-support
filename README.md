@@ -274,7 +274,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Keep the Screen Private](posts/199-ai-ethics-keep-the-screen-private.md) — AI ethics: why mental health tools should protect people who share phones, rooms, or crowded spaces, using discreet alerts, quick-hide screens, and no sensitive previews on the lock screen
 
-Next up: boat living.
+- [Keep a Dry Place to Sleep](posts/200-boat-living-keep-a-dry-place-to-sleep.md) — boat living: why protecting one dry bunk on an old timber boat keeps a crew steady, and why a safe place to rest is the base everything else stands on
+
+Next up: support work philosophy.
 
 ## License
 
