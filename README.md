@@ -286,7 +286,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Keep the Compass Away from the Iron](posts/205-boat-living-keep-the-compass-away-from-the-iron.md) — boat living: why steel tools and heavy wiring near a steering compass quietly pull a boat off course, and why checking what surrounds your guide matters in support work too
 
-Next up: support work philosophy.
+- [Leave Room for a Laugh](posts/206-support-work-philosophy-leave-room-for-a-laugh.md) — support work philosophy: why shared humour—never at someone's expense—keeps people human when everything around them feels heavy, and how letting people lead the tone builds real trust
+
+Next up: system critique.
 
 ## License
 
