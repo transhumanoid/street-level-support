@@ -284,7 +284,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Ask for a Star Rating After a Bad Night](posts/204-ai-ethics-dont-ask-for-a-star-rating-after-a-bad-night.md) — AI ethics: why popping up customer-satisfaction stars after a distress chat turns care into unpaid quality control, and how to gather feedback on calm days instead
 
-Next up: boat living.
+- [Keep the Compass Away from the Iron](posts/205-boat-living-keep-the-compass-away-from-the-iron.md) — boat living: why steel tools and heavy wiring near a steering compass quietly pull a boat off course, and why checking what surrounds your guide matters in support work too
+
+Next up: support work philosophy.
 
 ## License
 
