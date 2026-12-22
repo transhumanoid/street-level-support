@@ -280,7 +280,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Waiting Rooms Built Like Checkpoints](posts/202-system-critique-waiting-rooms-built-like-checkpoints.md) — system critique: why thick glass, bolted chairs, and buzzers put frightened people on edge before anyone says hello, and how calmer front rooms prevent blow-ups
 
-Next up: housing economics.
+- [Don't Pack Everyone Into One Block](posts/203-housing-economics-dont-pack-everyone-into-one-block.md) — housing economics: why crowding dozens of people in distress into one purpose-built block often raises conflict, repair bills, and turnover, and why scattered-site homes work better
+
+Next up: AI ethics.
 
 ## License
 
