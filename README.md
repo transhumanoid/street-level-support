@@ -282,7 +282,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Pack Everyone Into One Block](posts/203-housing-economics-dont-pack-everyone-into-one-block.md) — housing economics: why crowding dozens of people in distress into one purpose-built block often raises conflict, repair bills, and turnover, and why scattered-site homes work better
 
-Next up: AI ethics.
+- [Don't Ask for a Star Rating After a Bad Night](posts/204-ai-ethics-dont-ask-for-a-star-rating-after-a-bad-night.md) — AI ethics: why popping up customer-satisfaction stars after a distress chat turns care into unpaid quality control, and how to gather feedback on calm days instead
+
+Next up: boat living.
 
 ## License
 
