@@ -297,7 +297,10 @@ Longer public drafts that expand one thread at a time:
 
 - [Tie a Knot You Can Untie](posts/210-boat-living-tie-a-knot-you-can-untie.md) — boat living: why a knot that jams under load turns safety into a trap on a timber boat, and why support plans need clean ways to loosen when life pulls hard
 
-Next up: support work philosophy.
+
+- [Hand Back the Pen](posts/211-support-work-philosophy-hand-back-the-pen.md) — support work philosophy: why taking over someone's forms and plans to save time quietly strips away their voice, and how letting people hold the pen keeps them in charge of their own story
+
+Next up: system critique.
 
 ## License
 
