@@ -315,7 +315,9 @@ Longer public drafts that expand one thread at a time:
 
 - [No Interpreter in the Room](posts/217-system-critique-no-interpreter-in-the-room.md) — system critique: why trying to muddle through in a second language—or leaning on family members to translate—leads to missed care and avoidable crises, and why booking a qualified interpreter costs far less than fixing a misunderstanding later
 
-Next up: housing economics.
+- [A Ramp Costs Less Than a Ward](posts/218-housing-economics-a-ramp-costs-less-than-a-ward.md) — housing economics: why putting people with limited mobility into walk-up flats without basic grab rails leads to falls and avoidable hospital stays, and why funding step-free access early costs far less than emergency care
+
+Next up: AI ethics.
 
 ## License
 
