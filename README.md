@@ -300,7 +300,10 @@ Longer public drafts that expand one thread at a time:
 
 - [Hand Back the Pen](posts/211-support-work-philosophy-hand-back-the-pen.md) — support work philosophy: why taking over someone's forms and plans to save time quietly strips away their voice, and how letting people hold the pen keeps them in charge of their own story
 
-Next up: system critique.
+
+- [Nowhere to Leave Your Bag](posts/212-system-critique-nowhere-to-leave-your-bag.md) — system critique: why turning people away—or making them dump their belongings outside—because a clinic has no lockers costs far more in missed care than a row of cheap cupboards
+
+Next up: housing economics.
 
 ## License
 
