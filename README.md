@@ -311,7 +311,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Check the Brushes Before You Blame the Motor](posts/215-boat-living-check-the-brushes-before-you-blame-the-motor.md) — boat living: why a brushed forklift motor in an old timber vessel is built to have small wear parts checked and swapped by hand, and why support work should look for worn everyday basics before writing off a person or a plan
 
-Next up: support work philosophy.
+- [Don't Treat a Slip Like Square One](posts/216-support-work-philosophy-dont-treat-a-slip-like-square-one.md) — support work philosophy: why wiping out months of hard-won trust after one bad week pushes people away, and why counting what still stands helps them find their footing again
+
+Next up: system critique.
 
 ## License
 
