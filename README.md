@@ -292,7 +292,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Let People Transfer Without Losing Their Place](posts/208-housing-economics-let-people-transfer-without-losing-their-place.md) — housing economics: why trapping tenants in unsafe or unworkable flats—or forcing them back to the bottom of the waitlist to move—drives people back into crisis shelters, and why smooth transfers save money and keep tenancies intact
 
-Next up: AI ethics.
+- [Say Who Paid for It](posts/209-ai-ethics-say-who-paid-for-it.md) — AI ethics: why hiding whether a mental health tool is funded by an employer, an insurer, a charity, or investors asks for trust without earning it, and how plain ownership labels help people decide what to share
+
+Next up: boat living.
 
 ## License
 
