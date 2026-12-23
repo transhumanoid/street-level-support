@@ -309,7 +309,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Keep the Local Numbers Working](posts/214-ai-ethics-keep-the-local-numbers-working.md) — AI ethics: why letting a chat tool guess helpline numbers or hand out closed clinics burns through a person's last energy for asking for help, and why referrals should come from a live, verified local directory
 
-Next up: boat living.
+- [Check the Brushes Before You Blame the Motor](posts/215-boat-living-check-the-brushes-before-you-blame-the-motor.md) — boat living: why a brushed forklift motor in an old timber vessel is built to have small wear parts checked and swapped by hand, and why support work should look for worn everyday basics before writing off a person or a plan
+
+Next up: support work philosophy.
 
 ## License
 
