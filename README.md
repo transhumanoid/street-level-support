@@ -288,7 +288,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Leave Room for a Laugh](posts/206-support-work-philosophy-leave-room-for-a-laugh.md) — support work philosophy: why shared humour—never at someone's expense—keeps people human when everything around them feels heavy, and how letting people lead the tone builds real trust
 
-Next up: system critique.
+- [Leave a Chair for a Friend](posts/207-system-critique-leave-a-chair-for-a-friend.md) — system critique: why making people walk into assessments alone drains their confidence, and why welcoming a chosen friend or peer advocate leads to clearer, fairer care
+
+Next up: housing economics.
 
 ## License
 
