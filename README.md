@@ -294,7 +294,10 @@ Longer public drafts that expand one thread at a time:
 
 - [Say Who Paid for It](posts/209-ai-ethics-say-who-paid-for-it.md) — AI ethics: why hiding whether a mental health tool is funded by an employer, an insurer, a charity, or investors asks for trust without earning it, and how plain ownership labels help people decide what to share
 
-Next up: boat living.
+
+- [Tie a Knot You Can Untie](posts/210-boat-living-tie-a-knot-you-can-untie.md) — boat living: why a knot that jams under load turns safety into a trap on a timber boat, and why support plans need clean ways to loosen when life pulls hard
+
+Next up: support work philosophy.
 
 ## License
 
