@@ -303,7 +303,10 @@ Longer public drafts that expand one thread at a time:
 
 - [Nowhere to Leave Your Bag](posts/212-system-critique-nowhere-to-leave-your-bag.md) — system critique: why turning people away—or making them dump their belongings outside—because a clinic has no lockers costs far more in missed care than a row of cheap cupboards
 
-Next up: housing economics.
+
+- [Room for the Kids to Stay Over](posts/213-housing-economics-room-for-the-kids-to-visit.md) — housing economics: why funding only cramped single-room studios keeps parents separated from their children and leaves the public paying far more for out-of-home care than a modest second bedroom would cost
+
+Next up: AI ethics.
 
 ## License
 
