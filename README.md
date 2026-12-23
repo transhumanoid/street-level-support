@@ -290,7 +290,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Leave a Chair for a Friend](posts/207-system-critique-leave-a-chair-for-a-friend.md) — system critique: why making people walk into assessments alone drains their confidence, and why welcoming a chosen friend or peer advocate leads to clearer, fairer care
 
-Next up: housing economics.
+- [Let People Transfer Without Losing Their Place](posts/208-housing-economics-let-people-transfer-without-losing-their-place.md) — housing economics: why trapping tenants in unsafe or unworkable flats—or forcing them back to the bottom of the waitlist to move—drives people back into crisis shelters, and why smooth transfers save money and keep tenancies intact
+
+Next up: AI ethics.
 
 ## License
 
