@@ -313,7 +313,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Treat a Slip Like Square One](posts/216-support-work-philosophy-dont-treat-a-slip-like-square-one.md) — support work philosophy: why wiping out months of hard-won trust after one bad week pushes people away, and why counting what still stands helps them find their footing again
 
-Next up: system critique.
+- [No Interpreter in the Room](posts/217-system-critique-no-interpreter-in-the-room.md) — system critique: why trying to muddle through in a second language—or leaning on family members to translate—leads to missed care and avoidable crises, and why booking a qualified interpreter costs far less than fixing a misunderstanding later
+
+Next up: housing economics.
 
 ## License
 
