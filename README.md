@@ -306,7 +306,10 @@ Longer public drafts that expand one thread at a time:
 
 - [Room for the Kids to Stay Over](posts/213-housing-economics-room-for-the-kids-to-visit.md) — housing economics: why funding only cramped single-room studios keeps parents separated from their children and leaves the public paying far more for out-of-home care than a modest second bedroom would cost
 
-Next up: AI ethics.
+
+- [Keep the Local Numbers Working](posts/214-ai-ethics-keep-the-local-numbers-working.md) — AI ethics: why letting a chat tool guess helpline numbers or hand out closed clinics burns through a person's last energy for asking for help, and why referrals should come from a live, verified local directory
+
+Next up: boat living.
 
 ## License
 
