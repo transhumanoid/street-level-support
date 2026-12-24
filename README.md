@@ -319,7 +319,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Pretend to Remember](posts/219-ai-ethics-dont-pretend-to-remember.md) — AI ethics: why chat tools that bluff familiarity—or silently forget what someone shared—break trust faster than an honest reset, and how plain memory controls keep people safe
 
-Next up: boat living.
+- [Put Out the Fenders Before You Need Them](posts/220-boat-living-put-out-the-fenders-before-you-need-them.md) — boat living: why hanging fenders before you enter the dock protects an old timber hull from hard knocks, and why putting quiet buffers in place before a rough week prevents damage that crisis teams cannot easily undo
+
+Next up: support work philosophy.
 
 ## License
 
