@@ -327,7 +327,9 @@ Longer public drafts that expand one thread at a time:
 
 - [A Cool Room Costs Less Than an Ambulance](posts/223-housing-economics-a-cool-room-costs-less-than-an-ambulance.md) — housing economics: why uninsulated low-income flats with no shade or cooling turn summer heatwaves into medical and mental health emergencies, and why fitting basic cooling early costs far less than emergency care
 
-Next up: AI ethics.
+- [Don't Cut People Off for Swearing](posts/224-ai-ethics-dont-cut-people-off-for-swearing.md) — AI ethics: why automated tone filters that scold or lock out people for swearing leave them alone mid-crisis, and why support tools should handle rough language calmly without taking offence
+
+Next up: boat living.
 
 ## License
 
