@@ -337,7 +337,9 @@ Longer public drafts that expand one thread at a time:
 
 - [A Proper Lock Costs Less Than a Crisis](posts/228-housing-economics-a-proper-lock-costs-less-than-a-crisis.md) — housing economics: why broken entry doors, flimsy locks, and dark hallways keep tenants on edge and undermine recovery, and why basic physical security costs far less than a failed tenancy or emergency care
 
-Next up: AI ethics.
+- [Don't Guess About Medication](posts/229-ai-ethics-dont-guess-about-medication.md) — AI ethics: why mental health chat tools should never guess about changing, skipping, or stopping prescriptions, and how listening calmly while pointing straight to a pharmacist or nurse line keeps people safe
+
+Next up: boat living.
 
 ## License
 
