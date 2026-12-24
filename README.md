@@ -333,7 +333,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Make Them Tell the Whole Story Again](posts/226-support-work-philosophy-dont-make-them-tell-the-whole-story-again.md) — support work philosophy: why asking people to repeat their hardest history to every new worker drains trust and pushes them away, and how asking only for what is needed today keeps support human
 
-Next up: system critique.
+- [Nowhere for the Kids to Wait](posts/227-system-critique-nowhere-for-the-kids-to-wait.md) — system critique: why turning parents away because a clinic bans children from sessions—without offering childcare or a safe waiting area—leads to missed care and avoidable crises, and why basic family support costs far less than emergency intervention
+
+Next up: housing economics.
 
 ## License
 
