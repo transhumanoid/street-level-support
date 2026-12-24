@@ -321,7 +321,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Put Out the Fenders Before You Need Them](posts/220-boat-living-put-out-the-fenders-before-you-need-them.md) — boat living: why hanging fenders before you enter the dock protects an old timber hull from hard knocks, and why putting quiet buffers in place before a rough week prevents damage that crisis teams cannot easily undo
 
-Next up: support work philosophy.
+- [Don't Test Their Gratitude](posts/221-support-work-philosophy-dont-test-their-gratitude.md) — support work philosophy: why expecting people in distress to perform thankfulness turns basic support into a manners test, and how offering help with no emotional strings builds real trust
+
+Next up: system critique.
 
 ## License
 
