@@ -317,7 +317,9 @@ Longer public drafts that expand one thread at a time:
 
 - [A Ramp Costs Less Than a Ward](posts/218-housing-economics-a-ramp-costs-less-than-a-ward.md) — housing economics: why putting people with limited mobility into walk-up flats without basic grab rails leads to falls and avoidable hospital stays, and why funding step-free access early costs far less than emergency care
 
-Next up: AI ethics.
+- [Don't Pretend to Remember](posts/219-ai-ethics-dont-pretend-to-remember.md) — AI ethics: why chat tools that bluff familiarity—or silently forget what someone shared—break trust faster than an honest reset, and how plain memory controls keep people safe
+
+Next up: boat living.
 
 ## License
 
