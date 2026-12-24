@@ -331,7 +331,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Keep the Ballast Low](posts/225-boat-living-keep-the-ballast-low.md) — boat living: why placing heavy batteries and gear low near the keel keeps an old timber hull steady in choppy water, and why support systems fail when they stack weight at the top instead of funding everyday basics
 
-Next up: support work philosophy.
+- [Don't Make Them Tell the Whole Story Again](posts/226-support-work-philosophy-dont-make-them-tell-the-whole-story-again.md) — support work philosophy: why asking people to repeat their hardest history to every new worker drains trust and pushes them away, and how asking only for what is needed today keeps support human
+
+Next up: system critique.
 
 ## License
 
