@@ -325,7 +325,9 @@ Longer public drafts that expand one thread at a time:
 
 - [A Prescription You Can't Fill](posts/222-system-critique-a-prescription-you-cant-fill.md) — system critique: why handing someone a paper prescription at discharge without checking if they can pay for, collect, or store the medicine leads to avoidable relapses, and why removing small barriers at the counter costs far less than another emergency stay
 
-Next up: housing economics.
+- [A Cool Room Costs Less Than an Ambulance](posts/223-housing-economics-a-cool-room-costs-less-than-an-ambulance.md) — housing economics: why uninsulated low-income flats with no shade or cooling turn summer heatwaves into medical and mental health emergencies, and why fitting basic cooling early costs far less than emergency care
+
+Next up: AI ethics.
 
 ## License
 
