@@ -339,7 +339,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Guess About Medication](posts/229-ai-ethics-dont-guess-about-medication.md) — AI ethics: why mental health chat tools should never guess about changing, skipping, or stopping prescriptions, and how listening calmly while pointing straight to a pharmacist or nurse line keeps people safe
 
-Next up: boat living.
+- [Never Cut a Line Until You Know What It Holds](posts/230-boat-living-never-cut-a-line-until-you-know-what-it-holds.md) — boat living: why you trace both ends of a rope on an old timber boat before reaching for a knife, and why services and people get hurt when systems cut informal supports without checking what weight they carry
+
+Next up: support work philosophy.
 
 ## License
 
