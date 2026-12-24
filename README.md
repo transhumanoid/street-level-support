@@ -335,7 +335,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Nowhere for the Kids to Wait](posts/227-system-critique-nowhere-for-the-kids-to-wait.md) — system critique: why turning parents away because a clinic bans children from sessions—without offering childcare or a safe waiting area—leads to missed care and avoidable crises, and why basic family support costs far less than emergency intervention
 
-Next up: housing economics.
+- [A Proper Lock Costs Less Than a Crisis](posts/228-housing-economics-a-proper-lock-costs-less-than-a-crisis.md) — housing economics: why broken entry doors, flimsy locks, and dark hallways keep tenants on edge and undermine recovery, and why basic physical security costs far less than a failed tenancy or emergency care
+
+Next up: AI ethics.
 
 ## License
 
