@@ -329,7 +329,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Cut People Off for Swearing](posts/224-ai-ethics-dont-cut-people-off-for-swearing.md) — AI ethics: why automated tone filters that scold or lock out people for swearing leave them alone mid-crisis, and why support tools should handle rough language calmly without taking offence
 
-Next up: boat living.
+- [Keep the Ballast Low](posts/225-boat-living-keep-the-ballast-low.md) — boat living: why placing heavy batteries and gear low near the keel keeps an old timber hull steady in choppy water, and why support systems fail when they stack weight at the top instead of funding everyday basics
+
+Next up: support work philosophy.
 
 ## License
 
