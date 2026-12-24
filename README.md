@@ -323,7 +323,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Test Their Gratitude](posts/221-support-work-philosophy-dont-test-their-gratitude.md) — support work philosophy: why expecting people in distress to perform thankfulness turns basic support into a manners test, and how offering help with no emotional strings builds real trust
 
-Next up: system critique.
+- [A Prescription You Can't Fill](posts/222-system-critique-a-prescription-you-cant-fill.md) — system critique: why handing someone a paper prescription at discharge without checking if they can pay for, collect, or store the medicine leads to avoidable relapses, and why removing small barriers at the counter costs far less than another emergency stay
+
+Next up: housing economics.
 
 ## License
 
