@@ -351,7 +351,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Keep a Hand Pump You Can Work in the Dark](posts/235-boat-living-keep-a-hand-pump-you-can-work-in-the-dark.md) — boat living: why a 1945 timber boat needs a plain manual bilge pump alongside electric gear, and why mental health and social services should keep simple human fallbacks that still work when portals, phones, and apps fail
 
-Next up: support work philosophy.
+- [Don't Walk Ahead of Them](posts/236-support-work-philosophy-dont-walk-ahead-of-them.md) — support work philosophy: why striding ahead with a lanyard turns a walk into an escort, and how matching someone's pace keeps dignity and trust intact
+
+Next up: system critique.
 
 ## License
 
