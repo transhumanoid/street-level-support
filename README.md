@@ -345,7 +345,9 @@ Longer public drafts that expand one thread at a time:
 
 - [A Referral That Expires Before the Waitlist Moves](posts/232-system-critique-a-referral-that-expires-before-the-waitlist-moves.md) — system critique: why setting referral expiry dates shorter than a clinic's own waitlist forces people back to square one just for waiting, and how extending referrals while someone is in the queue prevents avoidable drop-offs
 
-Next up: housing economics.
+- [A Secure Mailbox Costs Less Than a Missed Letter](posts/233-housing-economics-a-secure-mailbox-costs-less-than-a-missed-letter.md) — housing economics: why broken or missing mailboxes in low-cost housing cause missed benefit reviews, clinic letters, and tenancy notices that trigger avoidable crises, and how a lockable box protects stability for a fraction of the cost
+
+Next up: AI ethics.
 
 ## License
 
