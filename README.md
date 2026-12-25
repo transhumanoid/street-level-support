@@ -353,7 +353,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Walk Ahead of Them](posts/236-support-work-philosophy-dont-walk-ahead-of-them.md) — support work philosophy: why striding ahead with a lanyard turns a walk into an escort, and how matching someone's pace keeps dignity and trust intact
 
-Next up: system critique.
+- [A Discharge Summary Nobody Sent](posts/237-system-critique-a-discharge-summary-nobody-sent.md) — system critique: why letting someone leave a ward or clinic before their handoff notes reach their doctor causes medication mix-ups and avoidable returns, and how a plain-language summary given on the day keeps care connected
+
+Next up: housing economics.
 
 ## License
 
