@@ -349,7 +349,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Flood the Screen](posts/234-ai-ethics-dont-flood-the-screen.md) — AI ethics: why walls of text and long checklists overwhelm people in distress, and how short, calm replies that match their pace keep support usable
 
-Next up: boat living.
+- [Keep a Hand Pump You Can Work in the Dark](posts/235-boat-living-keep-a-hand-pump-you-can-work-in-the-dark.md) — boat living: why a 1945 timber boat needs a plain manual bilge pump alongside electric gear, and why mental health and social services should keep simple human fallbacks that still work when portals, phones, and apps fail
+
+Next up: support work philosophy.
 
 ## License
 
