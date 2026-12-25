@@ -347,7 +347,9 @@ Longer public drafts that expand one thread at a time:
 
 - [A Secure Mailbox Costs Less Than a Missed Letter](posts/233-housing-economics-a-secure-mailbox-costs-less-than-a-missed-letter.md) — housing economics: why broken or missing mailboxes in low-cost housing cause missed benefit reviews, clinic letters, and tenancy notices that trigger avoidable crises, and how a lockable box protects stability for a fraction of the cost
 
-Next up: AI ethics.
+- [Don't Flood the Screen](posts/234-ai-ethics-dont-flood-the-screen.md) — AI ethics: why walls of text and long checklists overwhelm people in distress, and how short, calm replies that match their pace keep support usable
+
+Next up: boat living.
 
 ## License
 
