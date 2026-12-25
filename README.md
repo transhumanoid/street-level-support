@@ -343,7 +343,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Don't Panic When They Are Honest](posts/231-support-work-philosophy-dont-panic-when-they-are-honest.md) — support work philosophy: why reacting with fear or hair-trigger checklists when someone admits a relapse, skipped medication, or dark thoughts teaches people to hide the truth, and how staying steady keeps real communication open
 
-Next up: system critique.
+- [A Referral That Expires Before the Waitlist Moves](posts/232-system-critique-a-referral-that-expires-before-the-waitlist-moves.md) — system critique: why setting referral expiry dates shorter than a clinic's own waitlist forces people back to square one just for waiting, and how extending referrals while someone is in the queue prevents avoidable drop-offs
+
+Next up: housing economics.
 
 ## License
 
