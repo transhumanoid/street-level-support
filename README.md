@@ -341,7 +341,9 @@ Longer public drafts that expand one thread at a time:
 
 - [Never Cut a Line Until You Know What It Holds](posts/230-boat-living-never-cut-a-line-until-you-know-what-it-holds.md) — boat living: why you trace both ends of a rope on an old timber boat before reaching for a knife, and why services and people get hurt when systems cut informal supports without checking what weight they carry
 
-Next up: support work philosophy.
+- [Don't Panic When They Are Honest](posts/231-support-work-philosophy-dont-panic-when-they-are-honest.md) — support work philosophy: why reacting with fear or hair-trigger checklists when someone admits a relapse, skipped medication, or dark thoughts teaches people to hide the truth, and how staying steady keeps real communication open
+
+Next up: system critique.
 
 ## License
 
