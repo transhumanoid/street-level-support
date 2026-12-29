@@ -356,8 +356,9 @@ Longer public drafts that expand one thread at a time:
 - [A Discharge Summary Nobody Sent](posts/237-system-critique-a-discharge-summary-nobody-sent.md) — system critique: why letting someone leave a ward or clinic before their handoff notes reach their doctor causes medication mix-ups and avoidable returns, and how a plain-language summary given on the day keeps care connected
 - [A Working Fridge Costs Less Than a Hospital Bed](posts/238-housing-economics-a-working-fridge-costs-less-than-a-hospital-bed.md) — housing economics: why a broken or missing fridge in low-cost housing leads to spoiled food, unsafe medicines, and avoidable trips to hospital, and how fixing it fast protects health and tenancy for a fraction of the cost
 - [Let People Talk Instead of Type](posts/239-ai-ethics-let-people-talk-instead-of-type.md) — AI ethics: why a support tool that only works for confident typists and readers shuts out many of the people who need it most, and simple ways to let people speak, listen, and be understood instead
+- [Don't Overload the Dinghy](posts/240-boat-living-dont-overload-the-dinghy.md) — boat living: why loading too many people onto one worker, like too many passengers in a small dinghy, gets fewer people safely ashore, and how safe caseloads, more trips and honest waits keep everyone afloat
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
