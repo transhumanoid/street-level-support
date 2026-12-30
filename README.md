@@ -361,8 +361,9 @@ Longer public drafts that expand one thread at a time:
 - [Paying for Your Own File](posts/242-system-critique-paying-for-your-own-file.md) — system critique: why making people request, wait and sometimes pay for copies of their own records stalls housing and income applications for the people who need them most, and simple ways to put the proof in their hands
 - [A Washing Machine Costs Less Than a Lost Job](posts/243-housing-economics-a-washing-machine-costs-less-than-a-lost-job.md) — housing economics: why having no way to wash clothes and bedding quietly costs people jobs, appointments and tenancies, and cheap ways for housing providers to fix it
 - [Don't Lock People Out Over a Password](posts/244-ai-ethics-dont-lock-people-out-over-a-password.md) — AI ethics: why support tools that depend on passwords, codes sent to one phone, or email logins shut out the people most likely to lose those things, and simpler ways to let people back in
+- [Keep the Battery Cables Short and Thick](posts/245-boat-living-keep-the-battery-cables-short-and-thick.md) — boat living: what the electric conversion of an old timber Navy boat teaches about losing power in long thin cables, and why support should sit close to the people who draw on it
 
-Next up: boat living.
+Next up: support work philosophy.
 
 ## License
 
