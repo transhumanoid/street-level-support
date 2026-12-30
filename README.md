@@ -358,8 +358,9 @@ Longer public drafts that expand one thread at a time:
 - [Let People Talk Instead of Type](posts/239-ai-ethics-let-people-talk-instead-of-type.md) — AI ethics: why a support tool that only works for confident typists and readers shuts out many of the people who need it most, and simple ways to let people speak, listen, and be understood instead
 - [Don't Overload the Dinghy](posts/240-boat-living-dont-overload-the-dinghy.md) — boat living: why loading too many people onto one worker, like too many passengers in a small dinghy, gets fewer people safely ashore, and how safe caseloads, more trips and honest waits keep everyone afloat
 - [Say What Stays Private](posts/241-support-work-philosophy-say-what-stays-private.md) — support work philosophy: why telling people plainly what stays private, what gets written down and when you'd have to share, builds more trust than a signed consent form, and how to keep that promise
+- [Paying for Your Own File](posts/242-system-critique-paying-for-your-own-file.md) — system critique: why making people request, wait and sometimes pay for copies of their own records stalls housing and income applications for the people who need them most, and simple ways to put the proof in their hands
 
-Next up: system critique.
+Next up: housing economics.
 
 ## License
 
