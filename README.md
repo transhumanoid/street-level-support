@@ -362,8 +362,9 @@ Longer public drafts that expand one thread at a time:
 - [A Washing Machine Costs Less Than a Lost Job](posts/243-housing-economics-a-washing-machine-costs-less-than-a-lost-job.md) — housing economics: why having no way to wash clothes and bedding quietly costs people jobs, appointments and tenancies, and cheap ways for housing providers to fix it
 - [Don't Lock People Out Over a Password](posts/244-ai-ethics-dont-lock-people-out-over-a-password.md) — AI ethics: why support tools that depend on passwords, codes sent to one phone, or email logins shut out the people most likely to lose those things, and simpler ways to let people back in
 - [Keep the Battery Cables Short and Thick](posts/245-boat-living-keep-the-battery-cables-short-and-thick.md) — boat living: what the electric conversion of an old timber Navy boat teaches about losing power in long thin cables, and why support should sit close to the people who draw on it
+- [Carry a Phone Charger](posts/246-support-work-philosophy-carry-a-phone-charger.md) — support work philosophy: why a charged phone is often the thing a person on the street needs most, and how a cheap charger in a worker's bag keeps people connected to help, family and appointments
 
-Next up: support work philosophy.
+Next up: system critique.
 
 ## License
 
