@@ -359,8 +359,9 @@ Longer public drafts that expand one thread at a time:
 - [Don't Overload the Dinghy](posts/240-boat-living-dont-overload-the-dinghy.md) — boat living: why loading too many people onto one worker, like too many passengers in a small dinghy, gets fewer people safely ashore, and how safe caseloads, more trips and honest waits keep everyone afloat
 - [Say What Stays Private](posts/241-support-work-philosophy-say-what-stays-private.md) — support work philosophy: why telling people plainly what stays private, what gets written down and when you'd have to share, builds more trust than a signed consent form, and how to keep that promise
 - [Paying for Your Own File](posts/242-system-critique-paying-for-your-own-file.md) — system critique: why making people request, wait and sometimes pay for copies of their own records stalls housing and income applications for the people who need them most, and simple ways to put the proof in their hands
+- [A Washing Machine Costs Less Than a Lost Job](posts/243-housing-economics-a-washing-machine-costs-less-than-a-lost-job.md) — housing economics: why having no way to wash clothes and bedding quietly costs people jobs, appointments and tenancies, and cheap ways for housing providers to fix it
 
-Next up: housing economics.
+Next up: AI ethics.
 
 ## License
 
